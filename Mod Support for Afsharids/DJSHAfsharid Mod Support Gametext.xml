@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 10/3/2015 4:46:52 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_JFD_LEGISLATURE_NAME_CIVILIZATION_DJSH_AFSHARID">
+			<Text>Noble Council</Text>
+		</Row>
+		<Row Tag="TXT_KEY_JFD_HEAD_OF_GOVERNMENT_TITLE_CIVILIZATION_DJSH_AFSHARID">
+			<Text>Shahanshah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GENERIC_DJSH_AFSHARID_INFLUENTIAL_ON_AI_1">
+			<Text>Our people are now wearing your four-peaked hats and adopting Ja'farism. I worry the rest of the world will also succumb to the influence of your culture.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

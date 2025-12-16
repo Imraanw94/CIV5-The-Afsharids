@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 3/1/2015 9:40:45 AM -->
+<GameData>
+	<Language_en_US>
+		<!--Introduce the Naderi coinage system-->
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_NADERI_SILVER_COINS">
+			<Text>Introduce the Naderi Coinage System</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_NADERI_SILVER_COINS_DESC">
+			<Text>
+				Our economy is suffering from the extensive military campaigns we conduct, despite the riches we find during our conquests. A new coin should be introduced: the Naderi! It would surely boost the economy greatly.[NEWLINE]
+				[NEWLINE]Requirement/Restrictions:
+				[NEWLINE][ICON_BULLET]Player must be The Afsharids
+				[NEWLINE][ICON_BULLET]Must have at least {1_Gold} [ICON_GOLD] Gold in your treasury
+				[NEWLINE][ICON_BULLET]May only be enacted from the beginning of the Renaissance Era
+				[NEWLINE][ICON_BULLET]May only be enacted once
+				[NEWLINE]Costs:
+				[NEWLINE][ICON_BULLET]{2_Culture} [ICON_CULTURE] Culture
+				[NEWLINE][ICON_BULLET]2 [ICON_MAGISTRATES] Magistrates
+				[NEWLINE]Rewards:
+				[NEWLINE][ICON_BULLET]+2 [ICON_GOLD] Gold in all Cities
+				[NEWLINE][ICON_BULLET]Purchasing units with Gold [ICON_GOLD] reduced by 20%
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_NADERI_SILVER_COINS_ENACTED_DESC">
+			<Text>
+				Our economy is suffering from the extensive military campaigns we conduct, despite the riches we find during our conquests. A new coin should be introduced: the Naderi! It would surely boost the economy greatly.[NEWLINE]
+				[NEWLINE]Rewards:
+				[NEWLINE][ICON_BULLET]+2 [ICON_GOLD] Gold in all Cities
+				[NEWLINE][ICON_BULLET]Purchasing units with Gold [ICON_GOLD] reduced by 20%
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WORLD_EVENT_DJSH_NADERI_SILVER_COINS">
+			<Text>Nader Shah of The Afsharids has introduced a new coin: the Naderi.</Text>
+		</Row>
+
+		<!--Reform the Afsharid military-->
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_REFORM_THE_AFSHARID_MILITARY">
+			<Text>Reform the Afsharid Military</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_REFORM_THE_AFSHARID_MILITARY_DESC">
+			<Text>
+				A serious reform of the military is necessary. More power should be in control of the Shahanshah and less in the hands of the local tribes. We should put the majority of the army under your direct command.[NEWLINE]
+				[NEWLINE]Requirement/Restrictions:
+				[NEWLINE][ICON_BULLET]Player must be The Afsharids
+				[NEWLINE][ICON_BULLET]May only be enacted from the beginning of the Renaissance Era
+				[NEWLINE][ICON_BULLET]May only be enacted once
+				[NEWLINE]Costs:
+				[NEWLINE][ICON_BULLET]{1_Gold} [ICON_GOLD] Gold
+				[NEWLINE][ICON_BULLET]2 [ICON_MAGISTRATES] Magistrates
+				[NEWLINE]Rewards:
+				[NEWLINE][ICON_BULLET]-20% [ICON_GOLD] Maintenance Cost for units
+				[NEWLINE][ICON_BULLET]Units gain experience 50% faster
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DECISIONS_DJSH_REFORM_THE_AFSHARID_MILITARY_ENACTED_DESC">
+			<Text>
+				A serious reform of the military is necessary. More power should be in control of the Shahanshah and less in the hands of the local tribes. We should put the majority of the army under your direct command.[NEWLINE]
+				[NEWLINE]Rewards:
+				[NEWLINE][ICON_BULLET]-20% [ICON_GOLD] Maintenance Cost for units
+				[NEWLINE][ICON_BULLET]Units gain experience 50% faster
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WORLD_EVENT_DJSH_REFORM_THE_AFSHARID_MILITARY">
+			<Text>A serious reform took place in the Afsharid military.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
+			

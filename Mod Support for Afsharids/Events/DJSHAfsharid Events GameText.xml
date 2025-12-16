@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 3/1/2015 11:16:46 PM -->
+<GameData>
+	<Language_en_US>
+		<!-- Shahsevan's Support -->
+		<Row Tag="TXT_KEY_EVENT_DJSH_SHAHSEVAN_SUPPORT">
+			<Text>The Shahsevan's Support</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_SHAHSEVAN_SUPPORT_DESC">
+			<Text>
+				The Shahsevan tribe acknowledges your authority and to show you their support, they will send two units of their most esteemed cavalry to fight in our army![NEWLINE]
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_SHAHSEVAN_SUPPORT_OUTCOME_1">
+			<Text>Excellent, let them function as our elite shock troops!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_SHAHSEVAN_SUPPORT_OUTCOME_RESULT_1">
+			<Text>[ICON_BULLET][COLOR_POSITIVE_TEXT]Two free Shahsevan lancers appear near your [ICON_CAPITAL] Capital.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DJSH_SHAHSEVAN_SUPPORT_RESULT_1_NOTIFICATION">
+			<Text>The Shahsevan tribe supplied The Afsharids with elite lancers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WORLD_EVENT_DJSH_SHAHSEVAN_SUPPORT">
+			<Text>The Shahsevan tribe showed their support to Nader Shah of The Afsharids by providing elite lancers.</Text>
+		</Row>
+		<!-- Expressions of the chief Mullah -->
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH">
+			<Text>Expressions of the Chief Mullah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH_DESC">
+			<Text>
+				The foremost Mullah of our empire has expressed his support for The Safavids! This man is well respected and can influence the minds of many. We cannot allow this to happen. To deal with this relic of the past, we need to get rid of him.. but with discretion.[NEWLINE]
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH_OUTCOME_1">
+			<Text>Bribe or blackmail him and let him express support for us instead.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH_OUTCOME_2">
+			<Text>Assassinate him immediately!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH_OUTCOME_RESULT_1">
+			<Text>[ICON_BULLET][COLOR_NEGATIVE_TEXT]Lose {1_Num} [ICON_GOLD] Gold[ENDCOLOR][NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Gain {2_Num} [ICON_PRODUCTION] Production in the [ICON_CAPITAL] Capital.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_EVENT_DJSH_EXPRESSIONS_MULLAH_OUTCOME_RESULT_2">
+			<Text>[ICON_BULLET][COLOR_NEGATIVE_TEXT]Lose {1_Num} [ICON_PEACE] Faith[ENDCOLOR][NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Gain {2_Num} [ICON_PRODUCTION] Production in the [ICON_CAPITAL] Capital.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DJSH_EXPRESSIONS_MULLAH_OUTCOME_RESULT_1_NOTIFICATION">
+			<Text>The Mullah has been dealt with.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DJSH_EXPRESSIONS_MULLAH_OUTCOME_RESULT_2_NOTIFICATION">
+			<Text>The Mullah has retracted his words and spoke fondly of us.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_WORLD_EVENT_DJSH_EXPRESSIONS_MULLAH">
+			<Text>An important Mullah in The Afsharid Empire has expressed his support for the previous dynasty.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

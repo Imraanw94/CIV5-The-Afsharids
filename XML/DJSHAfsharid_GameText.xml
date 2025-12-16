@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 8/26/2013 9:33:44 PM -->
+<GameData>
+	<Language_en_US>
+		<!-- CIVILIZATION -->
+
+		<Row Tag="TXT_KEY_CIV_DJSH_AFSHARID_DESC">
+			<Text>Afsharid Empire</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_DJSH_AFSHARID_SHORT_DESC">
+			<Text>The Afsharids</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_DJSH_AFSHARID_ADJECTIVE">
+			<Text>Afsharid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DJSH_AFSHARID_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DJSH_AFSHARID_TEXT_1">
+			<Text>
+				The dynasty was founded in 1736 by the brilliant military commander Nader Shah, who deposed the last member of the Safavid dynasty and proclaimed himself King of Iran. During Nader's reign, Iran reached its greatest extent since the Sassanid Empire, and at its height it controlled modern day Iran, Armenia, Georgia, Azerbaijan, most of the North Caucasus, Afghanistan, Bahrain, most of Iraq and Kuwait, Turkmenistan, and Pakistan, and parts of Turkey, North India, and Oman. After his death, most of his empire was divided between the Zands and the Durranis, and Afsharid rule was confined to a small local state in Khorasan. Finally, the Afsharid dynasty was overthrown by Mohammad Khan Qajar in 1796, who would establish a new native Persian empire and restore Persian suzerainty over many of the afore mentioned regions.[NEWLINE][NEWLINE]The dynasty was named after the Turkic Afshar tribe to which Nader belonged. The Afshars had migrated from Turkestan to Azerbaijan in the 13th century. In the early 17th century, Shah Abbas the Great moved many Afshars from Azerbaijan to Khorasan to defend the north-eastern borders of his state against the Uzbeks, after which the Afshars became native to those regions. Nader belonged to the Qereqlu branch of the Afshars.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_DJSH_NADER_SHAH_TEXT">
+			<Text>Great Shahanshah of Iran, your might overcomes all! Being one of the greatest military minds, you were practically invincible! You only ever lost one battle, but took revenge soon after! Your supremacy was evident when you brought the mighty Mughal Empire to its knees, plundering the emperor of his riches. Under your rule, Iran reached its greatest extent since the Sassanid Empire, and would not ever be matched again.[NEWLINE][NEWLINE]Napoleon of Persia, your military exploits turned you into one of the most feared and powerful rulers of West Asia! Show your enemies no mercy once again! Can you build a massive empire by conquest once again? Will you bring your subjects infinite riches? Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_1">
+			<Text>Mashhad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_2">
+			<Text>Isfahan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_3">
+			<Text>Damghan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_4">
+			<Text>Hamadan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_5">
+			<Text>Nahavand</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_6">
+			<Text>Kermanshah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_7">
+			<Text>Shiraz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_8">
+			<Text>Qazvin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_9">
+			<Text>Tabriz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_10">
+			<Text>Bandar-e-Bushehr</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_11">
+			<Text>Bushehr</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_12">
+			<Text>Tehran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_13">
+			<Text>Resht</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_14">
+			<Text>Gulnabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_15">
+			<Text>Dastgerd</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_16">
+			<Text>Quchan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_17">
+			<Text>Murche-Khort</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_18">
+			<Text>Zarghan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_19">
+			<Text>Shirvan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_20">
+			<Text>Sabzevar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_21">
+			<Text>Zaveh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_22">
+			<Text>Gonabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_23">
+			<Text>Zibad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_24">
+			<Text>Dargaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_25">
+			<Text>Sangan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DJSH_AFSHARID_26">
+			<Text>Kfer Qal'eh</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_0">
+			<Text>Nadi</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_1">
+			<Text>Mariyeh</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_2">
+			<Text>Afari</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_3">
+			<Text>Adeleh</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_4">
+			<Text>Bahadur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_5">
+			<Text>Reza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_6">
+			<Text>Abbas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_7">
+			<Text>Adil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_8">
+			<Text>Ebrahim</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_DJSH_AFSHARID_9">
+			<Text>Ardashir</Text>
+		</Row>
+
+		<!-- LEADER -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH">
+			<Text>Nader Shah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_TEXT_1">
+			<Text>Nader Shah Afshar or Nadir Shah ruled as Shah of Iran (1736–47) and was the founder of the Afsharid dynasty which briefly became one of the most powerful Persian dynasties in Iranian history. Because of his military genius as evidenced in numerous martial encounters throughout the Naderian Wars, some historians have described him as the Napoleon of Persia or the Second Alexander.[NEWLINE][NEWLINE]Nader Shah was born in the fortress of Dastgerd into the Qereqlu clan of the Afshars, a semi-nomadic Qizilbash tribe settled in the northern valleys of Khorasan, a province in the north-east of the Persian Empire. According to legends, Nader and his mother were carried off as slaves by marauding Uzbek or Turkmen tribesmen, but Nader managed to escape. He joined a band of brigands while still a boy and eventually became their leader. Under the patronage of Afshar chieftains, he rose through the ranks to become a powerful military figure.[NEWLINE][NEWLINE]Nader grew up during the final years of the Safavid dynasty which had ruled Iran since 1502. By the early 18th century the state was in serious decline and the reigning shah, Sultan Husayn, was a weak ruler. When Sultan Husayn attempted to quell a rebellion by the Ghilzai Afghans in Kandahar, the governor he sent (Gurgin Khan) was killed. Under their leader Mahmud Hotaki, the rebellious Afghans moved westwards against the shah himself and in 1722 they defeated a force at the Battle of Gulnabad and then besieged the capital, Isfahan. The Sultan's son declared himself Shah Tahmasp II, while seeking refuge with the Qajars. Shah Tahmasp II contacted Nader Shah to ask for his support. He agreed and thus became a figure of national importance. When Nader discovered that Fath Ali Khan was in treacherous correspondence with Malek Mahmud and revealed this to the shah, Tahmasp executed him and made Nader the chief of his army instead. The new shah of the Ghilzai Afghans, Ashraf, decided to move against Nader but in September 1729, Nader defeated him at the Battle of Damghan and again decisively in November at Murchakhort, banishing the Afghans from Persian soil forever. Ashraf fled and Nader finally entered Isfahan, handing it over to Tahmasp in December. After a successful war against the Ottoman Empire, relations between Nader and the Shah declined as the latter grew jealous of his general's military successes. While Nader was absent in the east, Tahmasp tried to assert himself by launching a foolhardy campaign to recapture Yerevan. He ended up losing all of Nader's recent gains to the Ottomans, and signed a treaty ceding Georgia and Armenia in exchange for Tabriz. He forced Tahmasp to abdicate in favour of the Shah's son.[NEWLINE][NEWLINE]Nader decided he could win back the territory in Armenia and Georgia by seizing Ottoman Baghdad and then offering it in exchange for the lost provinces, but his plan went badly amiss when his army was routed by the Ottoman general Topal Osman Pasha near the city in 1733. Nader decided he needed to regain the initiative as soon as possible to save his position because revolts were already breaking out in Persia. He faced Topal again with a larger force and defeated and killed him. In January 1736, Nader held a qoroltai (a grand meeting in the tradition of Genghis Khan and Timur) on the Moghan plain in Azerbaijan. The leading political and religious figures attended. Nader suggested he should be proclaimed the new shah in place of the young Abbas III. Everyone agreed, many—if not most—enthusiastically, the rest fearing Nader's anger if they showed support for the deposed Safavids. In 1738, Nader Shah conquered Kandahar, the last outpost of the Hotaki dynasty. His thoughts now turned to the Mughal Empire of India.[NEWLINE][NEWLINE]This once powerful Muslim state was falling apart as the nobles became increasingly disobedient and the Hindu Marathas of the Maratha Empire made inroads on its territory from the south-west. It's ruler Muhammad Shah was powerless to reverse this disintegration. Nader asked for Afghan rebels to be handed over, but the Mughal emperor refused. Nader used the pretext of his Afghan enemies taking refuge in India to cross the border and in a brilliant campaign against the governor of peshawar he took a small contingent of his forces on a daunting flank march through nearly impassable mountain passes and took the enemy forces positioned at the mouth of the Khyber Pass completely by surprise, utterly beating them despite being outnumbered two-to-one. The news of the Persian army's swift and decisive successes against the northern vassal states of the Mughal empire caused much consternation in Delhi, prompting the Mughal ruler, Muhammad Shah, to summon an overwhelming force of some 300,000 men and march this gigantic host north towards the Persian army. Nader Shah crushed the Mughal army in less than three hours at the huge Battle of Karnal on 13 February 1739. After this spectacular victory, Nader captured Mohammad Shah and entered with him into Delhi. When a rumour broke out that Nader had been assassinated, some of the Indians attacked and killed Persian troops. Nader, furious, reacted by ordering his soldiers to plunder and sack the city. During the course of one day (March 22) 20,000 to 30,000 Indians were killed by the Persian troops, forcing Mohammad Shah to beg Nader for mercy. In response, Nader Shah agreed to withdraw, but Mohammad Shah paid the consequence in handing over the keys of his royal treasury, and losing even the Peacock Throne to the Persian emperor. The Peacock Throne thereafter served as a symbol of Persian imperial might. It is estimated that Nadir took away with him treasures worth as much as seven hundred million rupees. Among a trove of other fabulous jewels, Nader also gained the Koh-i-Noor and Darya-ye Noor diamonds. The Persian troops left Delhi at the beginning of May 1739. Nader's soldiers also took with them thousands of elephants, horses and camels, loaded with the booty they had collected. The plunder seized from India was so rich that Nader stopped taxation in Iran for a period of three years following his return.[NEWLINE][NEWLINE]His relation with his son Reza Qoli Mirza began to deteriorate after the latter ruled somewhat cruelly in absence of his father. Nevertheless, Nader Shah took his son with him to conquer Transoxiana. Nader Shah succeeded in this and then decided to punish Daghestan for killing his brother. On his way there, an assassin took a shot at him but failed. Nader Shah suspected his son and blinded him. Though he immediately regretted this action, he began killing the nobles who witnessed it. Nader Shah become increasingly paranoid and cruel. Nader Shah was assassinated by some of his officers, because they feared Nader Shah would execute them. They suprised him in his sleep, but managed to killed two of the assailants before dying.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_LIVED">
+			<Text>1688/98 - 1747 AD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_NAME">
+			<Text>Nader Shah Afshar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_SUBTITLE">
+			<Text>Leader of the Afsharids</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_TITLES_1">
+			<Text>Shahanshah of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_TITLES_2">
+			<Text>Napoleon of Persia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_TITLES_3">
+			<Text>The Second Alexander</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH_TITLES_4">
+			<Text>The last great Asian military conqueror</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID">
+			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. 33% chance that a random precious luxury, including the unique [ICON_RES_SAFFRON] Saffron luxury, will be gained when capturing a City.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID_SHORT">
+			<Text>Sack of Delhi</Text>
+		</Row>
+
+		<!-- Initial greetings -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_FIRST_GREETING_1">
+			<Text>Who are you? Another petty ruler? I am willing to incorporate your lands into my mighty empire, but you must be willing to fight for me.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_FIRST_GREETING_2">
+			<Text>Since when is just anyone allowed in here? What are you doing here? Do not ignite my anger, for you shall regret it.</Text>
+		</Row>
+		
+		<!-- When defeated -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_DEFEATED_1">
+			<Text>I sought to revitalize the might of Iran, but you wrecked it anyhow. Not ending my life would be a mistake, as I will seek revenge.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_DEFEATED_2">
+			<Text>I was nearly undefeated, but you emerged from the darkness and struck me down. End it if you must.</Text>
+		</Row>
+
+		<!-- When requesting Luxury Trade -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_LUXURY_TRADE_1">
+			<Text>That luxury would help to avoid revolts.</Text>
+		</Row>
+
+		<!-- When detecting AI Units near border -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_AGGRESSIVE_MILITARY_WARNING_1">
+			<Text>Are you planning to invade my realm? Are you oblivious to my reputation?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_AGGRESSIVE_MILITARY_WARNING_BAD_1">
+			<Text>Bring it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_AGGRESSIVE_MILITARY_WARNING_GOOD_1">
+			<Text>This will have consequences anyhow.</Text>
+		</Row>
+
+		<!-- When attacked -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_BETRAYED_1">
+			<Text>I expected this. You and your army shall burn.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_HOSTILE_1">
+			<Text>I will desecrate and destroy everything you hold dear.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_EXCITED_1">
+			<Text>Prepare yourself for the wrath of God.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_STRONG_EXCITED_1">
+			<Text>Practice is always good!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_STRONG_HOSTILE_1">
+			<Text>I have more important things to do than to fight your pathetic army!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_WEAK_EXCITED_1">
+			<Text>Never before have I met an equal. Let us see who will triumph!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_ATTACKED_WEAK_HOSTILE_1">
+			<Text>You will not trample me like an insect!</Text>
+		</Row>
+
+		<!-- When requesting coop war -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_COOP_WAR_REQUEST_1">
+			<Text>{1_PlayerName:textkey} is a threat both of our empires. Their extermination will benefit us both.</Text>
+		</Row>
+
+		<!-- Greetings -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_NEUTRAL_HELLO_1">
+			<Text>What?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_NEUTRAL_HELLO_2">
+			<Text>I see.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_NEUTRAL_HELLO_3">
+			<Text>So it's you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_POLITE_HELLO_1">
+			<Text>I welcome you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_HOSTILE_HELLO_1">
+			<Text>If you must.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_HOSTILE_HELLO_2">
+			<Text>Stay on your guard.</Text>
+		</Row>
+
+		<!-- Repeat -->
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_REPEAT_1">
+			<Text>What?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_REPEAT_2">
+			<Text>Hm?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_REPEAT_TOO_MUCH_1">
+			<Text>You should leave. I have important matters to attend to.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_GREETING_HOSTILE_REPEAT_1">
+			<Text>Leave now!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_REPEAT_NO_1">
+			<Text>No.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_REPEAT_TRADE_1">
+			<Text>You need to do better.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_REPEAT_TRADE_3">
+			<Text>That's not enough.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_DJSH_NADER_SHAH_REPEAT_TRADE_TOO_MUCH_1">
+			<Text>No, this will never work.</Text>
+		</Row>
+
+		<!-- BUILDINGS -->
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_DUMMY">
+			<Text>Afsharid Luxuries Trait</Text>
+		</Row>
+
+		<!-- UNITS -->
+		<Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI">
+			<Text>Jazayerchi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
+			<Text>During the Afsharid period, reforms were undertaken in the infantry arm where the corps was divided into three main components. The jazayerchi in the first rank, equipped with the best and heaviest form of musket available, namely the jazayer. The qarachurlu would be the rear ranks of the musketeers in the army firing their muskets after the jazayerchi. Finally there were the piyadegan who were armed with swords and spears, providing a specialised tool in the hand-to-hand fighting that would require their particular skills. These reforms structured the Persian infantry into a deadly force which could articulate itself appropriately in various circumstances.[NEWLINE][NEWLINE]The division of the Persian infantry gives us clues concerning their particular firing methods also. Dividing the musketeers into the jazayerchi who would fire first and then the qarachurlu who would fire subsequently strongly implies a fire-by-rank system of at least two lines deep. This is in addition to the description of various battles which describe the Persian infantry firing on mass in a highly disciplined manner and continuing to fire repeated salvoes. In the Persian army under Nader particular attention was given to personal marksmanship.[NEWLINE][NEWLINE]The best description of these troops comes from the account by Abraham of Crete’s account of Nader’s coronation in 1736: “They held their very large firearms in their hands. Each of the guns weighed more than fifteen okka (an okka was equivalent to 2.83lb). They held their arms with the barrels pointing upwards. Half of each barrel was decorated with golden rings, the other half with silver rings. They leaned on the guns as if they were rods. On their heads they wore felt hats. . . [on which] there were the words Allah-yallah written in three ways.”</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
+			<Text>The Jazayerchi replaces the Musketman. Unlike the Musketman, it has 3 [ICON_MOVES] Movement Points. Additionally, its flanking attack bonus is increased by 50%. Mounted units within two tiles gain a +50% flanking attack bonus as well. Combine this fast infantry unit with mounted units to effectively flank the enemy and gain a large attack bonus!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
+			<Text>A more mobile musketman replacement enabling itself and mounted units within two tiles to flank 50% more effectively.</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_UNIT_DJSH_TOOPCHI">
+			<Text>Toopchi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_TOOPCHI_TEXT">
+			<Text>Afsharid Imperial Persian Heavy Artillery Cannons were called “Toop” and the Heavy Artillerymen were called “Toopchi”. By the early 1740s Nader had created two powerful forces of siege artillery: one based on Kermanshah in the west, and the other stored at Merv in the north-east. On the campaign in Ottoman Iraq in 1743 Nader took with him (though they marched separately from the main army) a new siege train of 116 heavy cannons and 230 mortars, the latter for bombarding the interior of cities under siege. Contemporary illustrations show his troops using wheeled field artillery in battle, and their use is confirmed in the written sources.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_DJSH_TOOPCHI_STRATEGY">
+			<Text>The Toopchi replaces the Cannon. Unlike the Cannon, it does not need to set up to attack. It also starts with Bombardment I, granting a bonus versus land units. This allows access to promotions normally not available to siege units (and sooner as well). However, the downside of this unit is that it has a severe [ICON_STRENGTH] Defensive penalty.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_DJSH_TOOPCHI">
+			<Text>Does not need to set up to attack. Starts with Bombardment I. -50% [ICON_STRENGTH] Defense.</Text>
+		</Row>
+
+		<!-- PROMOTIONS -->
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI">
+			<Text>Persian Jazayer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_HELP">
+			<Text>+1 [ICON_MOVES] Movement.</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_2">
+			<Text>Jazayerchi's Support</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_2_HELP">
+			<Text>+50% Flank attack bonus.</Text>
+		</Row>
+
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_TOOPCHI">
+			<Text>Afsharid Mortar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_TOOPCHI_HELP">
+			<Text>Does not need to set up to attack. -50% Defense.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

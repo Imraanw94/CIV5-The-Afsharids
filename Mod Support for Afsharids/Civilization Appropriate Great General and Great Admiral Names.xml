@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 3/9/2015 8:18:43 PM -->
+<GameData>
+	<Unit_UniqueNames>
+		<Update>
+			<Where UniqueName="TXT_KEY_GREAT_PERSON_NADIR_SHAH" />
+			<Set CivilizationType="CIVILIZATION_DJSH_AFSHARID" />
+		</Update>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_TAHMASP_KHAN_JALAYER</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_MIRZA_QOLI</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_MORTEZA_QOLI</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_NASROLLAH_MIRZA</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_MULLAH_ADINEH_MOSTAFI</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_IBRAHIM_KHAN</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_HAJI_BEG_KHAN</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_GENERAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_LUTF_ALI_KHAN</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GREAT_ADMIRAL</UnitType>
+			<UniqueName>TXT_KEY_GREAT_PERSON_MOHAMMAD_TAQI_KHAN</UniqueName>
+			<CivilizationType>CIVILIZATION_DJSH_AFSHARID</CivilizationType>
+		</Row>
+	</Unit_UniqueNames>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_GREAT_PERSON_TAHMASP_KHAN_JALAYER">
+			<Text>Tahmasp Khan Jalayer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_MIRZA_QOLI">
+			<Text>Mirza Qoli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_MORTEZA_QOLI">
+			<Text>Morteza Qoli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_NASROLLAH_MIRZA">
+			<Text>Nasrollah Mirza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_MULLAH_ADINEH_MOSTAFI">
+			<Text>Mullah Adineh Mostafi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_IBRAHIM_KHAN">
+			<Text>Ibrahim Khan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_HAJI_BEG_KHAN">
+			<Text>Haji Beg Khan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_LUTF_ALI_KHAN">
+			<Text>Lutf Ali Khan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_GREAT_PERSON_MOHAMMAD_TAQI_KHAN">
+			<Text>Mohammad Taqi Khan</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
