@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4a557eaf-ca98-4080-a5c6-44e87d17880f" version="2">
+  <Properties>
+    <Name>The Afsharids (BNW)</Name>
+    <Teaser>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).</Teaser>
+    <Description>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).[NEWLINE][NEWLINE]
+Leader: Nader Shah[NEWLINE][NEWLINE]
+UA: Sack of Delhi - Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. 33% chance that a random precious luxury, including the unique Saffron luxury, will be gained when capturing a City.[NEWLINE][NEWLINE]
+UU: Jazayerchi. Replaces the Musketman. Unlike the Musketman, it has 3 [ICON_MOVES] Movement Points. Additionally, its flanking attack bonus is increased by 50%. Gunpowder and mounted units within two tiles gain a +50% flanking attack bonus as well. Combine this fast infantry unit with mounted units to effectively flank the enemy and gain a large attack bonus![NEWLINE][NEWLINE]
+UU: Toopchi. Replaces the Cannon. Unlike the Cannon, it does not need to set up to attack. It also starts with Bombardment I, granting a bonus versus land units. This allows access to promotions normally not available to siege units (and sooner as well). However, the downside of this unit is that it has a severe [ICON_STRENGTH] Defensive penalty.[NEWLINE][NEWLINE]
+Credits:[NEWLINE]
+regalmanemperor: map image[NEWLINE]
+Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
+    <Authors>DJSHenninger</Authors>
+    <SpecialThanks>Civitar, regalmanemperor</SpecialThanks>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References>
+    <Mod id="7fdd72a5-d4ae-441c-bc4e-2e3d2a26cff4" minversion="0" maxversion="999" title="Ethnic Units" />
+    <Mod id="36e88483-48fe-4545-b85f-bafc50dde315" minversion="0" maxversion="999" title="Yet (not) Another Earth Maps Pack" />
+    <Mod id="1153b26a-69fd-4cd5-899c-a8ba8e0e5e5d" minversion="0" maxversion="999" title="Civ IV Leader Traits in Civ V" />
+    <Mod id="01c131ef-2162-4a7b-b845-763a4e675940" minversion="0" maxversion="999" title="Unique Cultural Influence" />
+    <Mod id="eea66053-7579-481a-bb8d-2f3959b59974" minversion="0" maxversion="999" title="Piety and Prestige" />
+    <Mod id="e576894a-ed2b-4033-be14-ed1c8ceb81d3" minversion="0" maxversion="999" title="Map Labels" />
+    <Mod id="31a31d1c-b9d7-45e1-842c-23232d66cd47" minversion="0" maxversion="999" title="JFD's Cultural Diversity (Core)" />
+    <Mod id="fe245559-0525-41bb-9e1c-b281e018b5fc" minversion="0" maxversion="999" title="Civilization Appropriate Great General and Great Admiral Names" />
+    <Mod id="1f941088-b185-4159-865c-472df81247b2" minversion="0" maxversion="999" title="Sukritact's Events and Decisions" />
+    <Mod id="43868e8d-de88-48a1-a8d9-ce144e07f5e0" minversion="0" maxversion="999" title="JFD's Exploration Continued Expanded" />
+    <Mod id="d99bf7aa-51ac-4bef-bd88-d765b28e260e" minversion="0" maxversion="999" title="JFD's Sovereignty" />
+    <Mod id="a19351c5-c0b3-4b07-8695-4affaa199949" minversion="0" maxversion="999" title="JFD's and Pouakai's Mercenaries" />
+    <Mod id="34c6919a-fcb5-44cf-8a76-78380dbc39ab" minversion="0" maxversion="999" title="JFD's Chartered Ventures" />
+  </References>
+  <Blocks />
+  <Files>
+    <File md5="B0C2AF17A32F807EE7E389217AD8FAC0" import="1">DJSHAfsharids Art/Afsharid_DOM.dds</File>
+    <File md5="40FBE7B1BDA44C92F9BEDBF6FD19B26C" import="1">DJSHAfsharids Art/Afsharid_Icons128.dds</File>
+    <File md5="0E2FB2C4C333891C63B0F6D80CB5E4B0" import="1">DJSHAfsharids Art/Afsharid_Icons256.dds</File>
+    <File md5="C436BAADBD90531DB0014D8631350901" import="1">DJSHAfsharids Art/Afsharid_Icons32.dds</File>
+    <File md5="DAB928171D729DB4129B81009FDFE736" import="1">DJSHAfsharids Art/Afsharid_Icons45.dds</File>
+    <File md5="6EFF74C0DE1564CD026058D60259C60B" import="1">DJSHAfsharids Art/Afsharid_Icons64.dds</File>
+    <File md5="7AA60508B6A970329B1C5281FEB6A9C0" import="1">DJSHAfsharids Art/Afsharid_Icons80.dds</File>
+    <File md5="F204A1690840E8E30CFF6EBAA232D013" import="1">DJSHAfsharids Art/AlphaAfsharid128.dds</File>
+    <File md5="A23DD8313A01BDC1A00ED79378B8D34D" import="1">DJSHAfsharids Art/AlphaAfsharid16.dds</File>
+    <File md5="509AD01904ECE673F88A2AA63F8258C0" import="1">DJSHAfsharids Art/AlphaAfsharid24.dds</File>
+    <File md5="25F94169B9B35B454EE192387F286ED4" import="1">DJSHAfsharids Art/AlphaAfsharid256.dds</File>
+    <File md5="B99F90757A141C9823D245212789E861" import="1">DJSHAfsharids Art/AlphaAfsharid32.dds</File>
+    <File md5="09D7CAAA5B170EFE45413738436B0AD0" import="1">DJSHAfsharids Art/AlphaAfsharid45.dds</File>
+    <File md5="6875CF7323BF2CA8A1DE38708028237B" import="1">DJSHAfsharids Art/AlphaAfsharid48.dds</File>
+    <File md5="3B4C9336BE509CA1C6C0F90D5238562E" import="1">DJSHAfsharids Art/AlphaAfsharid64.dds</File>
+    <File md5="EBC6EEF1BDA504D121179682854DAC08" import="1">DJSHAfsharids Art/AlphaAfsharid80.dds</File>
+    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">DJSHAfsharids Art/AlphaJazayerchi.dds</File>
+    <File md5="AFA7199461B4CD914AC53EA437E199B5" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap.fxsxml</File>
+    <File md5="9D3EA09EE5F6BA57C68D0C52FFC47523" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap.gr2</File>
+    <File md5="C1AA8E0CB998594861EA22CDBEF5A8FB" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap_diff.dds</File>
+    <File md5="416295D24E7C6B9F0415BC44F9679628" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_sref.dds</File>
+    <File md5="09FB7713AEF95DA74DEE427C90C9FC4D" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi.fxsxml</File>
+    <File md5="EA2368625790E08DB003A7FE5BA24650" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi.gr2</File>
+    <File md5="557B485FB695EEFC290ECBDCF9D2D60B" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_crew_diff.dds</File>
+    <File md5="4A454A82805342E93364334DF8DCCA3F" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_crew_sref.dds</File>
+    <File md5="72F7D1058607B50A8C3370F87236DFC4" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_diff.dds</File>
+    <File md5="9D4788F3491DCAEBADD9767B306672A2" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_sref.dds</File>
+    <File md5="107D233853525FCE24D8B0763611A46C" import="1">DJSHAfsharids Art/MapAfsharid512.dds</File>
+    <File md5="92DEF8C50C97528F5B0751ACAD61A296" import="1">DJSHAfsharids Art/Nadershah_diplo.dds</File>
+    <File md5="58F1994C53426A938728442A88020300" import="1">DJSHAfsharids Art/Afsharid_Scene.xml</File>
+    <File md5="0933C5FDC3A60674FFCC51953B17BA86" import="1">DJSHAfsharids Art/Saffron_FontIcon.dds</File>
+    <File md5="53BC0C44BE53F3EA31527A9B125A2B68" import="0">Lua/Afsharid Functions.lua</File>
+    <File md5="D329446ADD5B2BE93DEF56F77B5593CD" import="0">Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</File>
+    <File md5="8A510E1C861CCF18F415D8940B2D95BE" import="0">Mod Support for Afsharids/DJSHAfsharid Mod Support Gametext.xml</File>
+    <File md5="E7A21A32B8A58C0CC14D294E2231C2E3" import="0">Mod Support for Afsharids/DJSHAfsharid Mod Support.sql</File>
+    <File md5="9A95B0991A1078E8AEFEC9A0BD2E1024" import="0">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions GameText.xml</File>
+    <File md5="810CFEAE0B2A5A2128F591CFF685AC36" import="1">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.lua</File>
+    <File md5="36CBB12420FAAE7801E4FDA33F6A0AAE" import="0">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.xml</File>
+    <File md5="E8C10A839BD6A328624439FCB280B43A" import="0">Mod Support for Afsharids/Events/DJSHAfsharid Events.xml</File>
+    <File md5="5AB9CCEAD3A7F016E0F5397EAA197CB8" import="0">Mod Support for Afsharids/Events/DJSHAfsharid Events GameText.xml</File>
+    <File md5="8ADDEA8CE49EDEEEDD87D86C67079248" import="1">Mod Support for Afsharids/Events/DJSHAfsharid Events.lua</File>
+    <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
+    <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
+    <File md5="EEC8718BEEC878E8F3271DD06E622767" import="1">XML/Saffron_FontIcon.ggxml</File>
+    <File md5="DCFA2EEAB361A24EAAE3AA28E4E7D810" import="1">XML/Saffron_FontIcon.xml</File>
+    <File md5="BAE44A78F1E3A5DA35DA335E31683C47" import="0">XML/DJSHAfsharid_Toopchi.xml</File>
+    <File md5="7DD13575C8A21113D41A547049922DE4" import="0">XML/DJSHAfsharid_Buildings.xml</File>
+    <File md5="035D3BA87D2B32F50967B9C72B3BBDC6" import="0">XML/DJSHAfsharid_CIV5colors.xml</File>
+    <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</File>
+    <File md5="A9F0E576BEF46ECEB89379C8E5CEF79F" import="0">XML/DJSHAfsharid_CIV5Leader_NaderShah.xml</File>
+    <File md5="1099836EB854196CC9012AF6DE5C188B" import="0">XML/DJSHAfsharid_CIV5Traits.xml</File>
+    <File md5="BB924E620A6B40FA716990A4AC3D79AA" import="0">XML/DJSHAfsharid_CIV5UnitPromotions.xml</File>
+    <File md5="04392076E5950E306AC040D3E7160DDC" import="0">XML/DJSHAfsharid_CIV5Units.xml</File>
+    <File md5="378C64CC8B32AEDC7DA555813182CB4F" import="0">XML/DJSHAfsharid_Civilization.xml</File>
+    <File md5="0A8B84C05DD9FE5F0B2DE0A7621EA712" import="0">XML/DJSHAfsharid_GameText.xml</File>
+    <File md5="F1A936D81BA224579522E513334C9AB2" import="0">XML/DJSHAfsharid_Music.xml</File>
+    <File md5="2D44F4FF7E39A5843B92FF2EF55523F4" import="0">XML/DJSHAfsharid_Jazayerchi.xml</File>
+    <File md5="623CD152ECF75ECB9325818BC18DADC4" import="0">XML/DJSHAfsharid_Diplomacy.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>DJSHAfsharids Art/Afsharid_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Diplomacy.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Buildings.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Civilization.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5colors.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5Leader_NaderShah.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5Traits.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5UnitPromotions.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_CIV5Units.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_GameText.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Music.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Jazayerchi.xml</UpdateDatabase>
+      <UpdateDatabase>XML/DJSHAfsharid_Toopchi.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Saffron_FontIcon.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/Events/DJSHAfsharid Events GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/Events/DJSHAfsharid Events.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/DJSHAfsharid Mod Support Gametext.xml</UpdateDatabase>
+      <UpdateDatabase>Mod Support for Afsharids/DJSHAfsharid Mod Support.sql</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="Lua/Afsharid Functions.lua">
+      <Name>Afsharid Functions</Name>
+      <Description>
+      </Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>
