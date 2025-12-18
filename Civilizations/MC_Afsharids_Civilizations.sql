@@ -45,7 +45,7 @@ VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_SETTLER', 1, 'UNITAI_SETTLE');
 --==========================================================================================================================		
 INSERT INTO Civilization_UnitClassOverrides
     (CivilizationType, UnitClassType, UnitType)
-VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_TERCIO', 'UNIT_DJSH_JAZAYERCHI'),
+VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNIT_SPANISH_TERCIO', 'UNIT_DJSH_JAZAYERCHI'),
        ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_LANCER', 'UNIT_MC_AFSHARID_SAVARAN');
 
 --==========================================================================================================================	
