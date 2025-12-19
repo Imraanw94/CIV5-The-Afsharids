@@ -43,37 +43,30 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
   </References>
   <Blocks />
   <Files>
-    <File md5="B0C2AF17A32F807EE7E389217AD8FAC0" import="1">DJSHAfsharids Art/Afsharid_DOM.dds</File>
-    <File md5="40FBE7B1BDA44C92F9BEDBF6FD19B26C" import="1">DJSHAfsharids Art/Afsharid_Icons128.dds</File>
-    <File md5="0E2FB2C4C333891C63B0F6D80CB5E4B0" import="1">DJSHAfsharids Art/Afsharid_Icons256.dds</File>
-    <File md5="C436BAADBD90531DB0014D8631350901" import="1">DJSHAfsharids Art/Afsharid_Icons32.dds</File>
-    <File md5="DAB928171D729DB4129B81009FDFE736" import="1">DJSHAfsharids Art/Afsharid_Icons45.dds</File>
-    <File md5="6EFF74C0DE1564CD026058D60259C60B" import="1">DJSHAfsharids Art/Afsharid_Icons64.dds</File>
-    <File md5="7AA60508B6A970329B1C5281FEB6A9C0" import="1">DJSHAfsharids Art/Afsharid_Icons80.dds</File>
-    <File md5="F204A1690840E8E30CFF6EBAA232D013" import="1">DJSHAfsharids Art/AlphaAfsharid128.dds</File>
-    <File md5="A23DD8313A01BDC1A00ED79378B8D34D" import="1">DJSHAfsharids Art/AlphaAfsharid16.dds</File>
-    <File md5="509AD01904ECE673F88A2AA63F8258C0" import="1">DJSHAfsharids Art/AlphaAfsharid24.dds</File>
-    <File md5="25F94169B9B35B454EE192387F286ED4" import="1">DJSHAfsharids Art/AlphaAfsharid256.dds</File>
-    <File md5="B99F90757A141C9823D245212789E861" import="1">DJSHAfsharids Art/AlphaAfsharid32.dds</File>
-    <File md5="09D7CAAA5B170EFE45413738436B0AD0" import="1">DJSHAfsharids Art/AlphaAfsharid45.dds</File>
-    <File md5="6875CF7323BF2CA8A1DE38708028237B" import="1">DJSHAfsharids Art/AlphaAfsharid48.dds</File>
-    <File md5="3B4C9336BE509CA1C6C0F90D5238562E" import="1">DJSHAfsharids Art/AlphaAfsharid64.dds</File>
-    <File md5="EBC6EEF1BDA504D121179682854DAC08" import="1">DJSHAfsharids Art/AlphaAfsharid80.dds</File>
-    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">DJSHAfsharids Art/AlphaJazayerchi.dds</File>
-    <File md5="AFA7199461B4CD914AC53EA437E199B5" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap.fxsxml</File>
-    <File md5="9D3EA09EE5F6BA57C68D0C52FFC47523" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap.gr2</File>
-    <File md5="C1AA8E0CB998594861EA22CDBEF5A8FB" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_blue_cap_diff.dds</File>
-    <File md5="416295D24E7C6B9F0415BC44F9679628" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/Streltsy_sref.dds</File>
-    <File md5="09FB7713AEF95DA74DEE427C90C9FC4D" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi.fxsxml</File>
-    <File md5="EA2368625790E08DB003A7FE5BA24650" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi.gr2</File>
-    <File md5="557B485FB695EEFC290ECBDCF9D2D60B" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_crew_diff.dds</File>
-    <File md5="4A454A82805342E93364334DF8DCCA3F" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_crew_sref.dds</File>
-    <File md5="72F7D1058607B50A8C3370F87236DFC4" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_diff.dds</File>
-    <File md5="9D4788F3491DCAEBADD9767B306672A2" import="1">DJSHAfsharids Art/DJSHAfsharid Unit Skin/u_afsharid_toopchi_sref.dds</File>
-    <File md5="107D233853525FCE24D8B0763611A46C" import="1">DJSHAfsharids Art/MapAfsharid512.dds</File>
-    <File md5="92DEF8C50C97528F5B0751ACAD61A296" import="1">DJSHAfsharids Art/Nadershah_diplo.dds</File>
-    <File md5="58F1994C53426A938728442A88020300" import="1">DJSHAfsharids Art/Afsharid_Scene.xml</File>
-    <File md5="0933C5FDC3A60674FFCC51953B17BA86" import="1">DJSHAfsharids Art/Saffron_FontIcon.dds</File>
+    <File md5="B0C2AF17A32F807EE7E389217AD8FAC0" import="1">Art/Scenes/Afsharid_DOM.dds</File>
+    <File md5="40FBE7B1BDA44C92F9BEDBF6FD19B26C" import="1">Art/Atlases/Afsharid_Icons128.dds</File>
+    <File md5="0E2FB2C4C333891C63B0F6D80CB5E4B0" import="1">Art/Atlases/Afsharid_Icons256.dds</File>
+    <File md5="C436BAADBD90531DB0014D8631350901" import="1">Art/Atlases/Afsharid_Icons32.dds</File>
+    <File md5="DAB928171D729DB4129B81009FDFE736" import="1">Art/Atlases/Afsharid_Icons45.dds</File>
+    <File md5="6EFF74C0DE1564CD026058D60259C60B" import="1">Art/Atlases/Afsharid_Icons64.dds</File>
+    <File md5="7AA60508B6A970329B1C5281FEB6A9C0" import="1">Art/Atlases/Afsharid_Icons80.dds</File>
+    <File md5="F204A1690840E8E30CFF6EBAA232D013" import="1">Art/Atlases/AlphaAfsharid128.dds</File>
+    <File md5="A23DD8313A01BDC1A00ED79378B8D34D" import="1">Art/Atlases/AlphaAfsharid16.dds</File>
+    <File md5="509AD01904ECE673F88A2AA63F8258C0" import="1">Art/Atlases/AlphaAfsharid24.dds</File>
+    <File md5="25F94169B9B35B454EE192387F286ED4" import="1">Art/Atlases/AlphaAfsharid256.dds</File>
+    <File md5="B99F90757A141C9823D245212789E861" import="1">Art/Atlases/AlphaAfsharid32.dds</File>
+    <File md5="09D7CAAA5B170EFE45413738436B0AD0" import="1">Art/Atlases/AlphaAfsharid45.dds</File>
+    <File md5="6875CF7323BF2CA8A1DE38708028237B" import="1">Art/Atlases/AlphaAfsharid48.dds</File>
+    <File md5="3B4C9336BE509CA1C6C0F90D5238562E" import="1">Art/Atlases/AlphaAfsharid64.dds</File>
+    <File md5="EBC6EEF1BDA504D121179682854DAC08" import="1">Art/Atlases/AlphaAfsharid80.dds</File>
+    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">Art/Models/AlphaJazayerchi.dds</File>
+    <File md5="AFA7199461B4CD914AC53EA437E199B5" import="1">Art/Models/Jazayerchi/Streltsy_blue_cap.fxsxml</File>
+    <File md5="9D3EA09EE5F6BA57C68D0C52FFC47523" import="1">Art/Models/Jazayerchi//Streltsy_blue_cap.gr2</File>
+    <File md5="C1AA8E0CB998594861EA22CDBEF5A8FB" import="1">Art/Models/Jazayerchi//Streltsy_blue_cap_diff.dds</File>
+    <File md5="416295D24E7C6B9F0415BC44F9679628" import="1">Art/Models/Jazayerchi//Streltsy_sref.dds</File>
+    <File md5="107D233853525FCE24D8B0763611A46C" import="1">Art/Scenes/MapAfsharid512.dds</File>
+    <File md5="92DEF8C50C97528F5B0751ACAD61A296" import="1">Art/Atlases/Nadershah_diplo.dds</File>
+    <File md5="58F1994C53426A938728442A88020300" import="1">Art/Scenes/Afsharid_Scene.xml</File>
     <File md5="53BC0C44BE53F3EA31527A9B125A2B68" import="0">Lua/Afsharid Functions.lua</File>
     <File md5="D329446ADD5B2BE93DEF56F77B5593CD" import="0">Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</File>
     <File md5="8A510E1C861CCF18F415D8940B2D95BE" import="0">Mod Support for Afsharids/DJSHAfsharid Mod Support Gametext.xml</File>
@@ -86,9 +79,6 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="8ADDEA8CE49EDEEEDD87D86C67079248" import="1">Mod Support for Afsharids/Events/DJSHAfsharid Events.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
-    <File md5="EEC8718BEEC878E8F3271DD06E622767" import="1">XML/Saffron_FontIcon.ggxml</File>
-    <File md5="DCFA2EEAB361A24EAAE3AA28E4E7D810" import="1">XML/Saffron_FontIcon.xml</File>
-    <File md5="BAE44A78F1E3A5DA35DA335E31683C47" import="0">XML/DJSHAfsharid_Toopchi.xml</File>
     <File md5="7DD13575C8A21113D41A547049922DE4" import="0">XML/DJSHAfsharid_Buildings.xml</File>
     <File md5="035D3BA87D2B32F50967B9C72B3BBDC6" import="0">XML/DJSHAfsharid_CIV5colors.xml</File>
     <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</File>
@@ -104,7 +94,7 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
   </Files>
   <Actions>
     <OnModActivated>
-      <UpdateDatabase>DJSHAfsharids Art/Afsharid_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>Core/Art/Afsharid_Scene.xml</UpdateDatabase>
       <UpdateDatabase>XML/DJSHAfsharid_Diplomacy.xml</UpdateDatabase>
       <UpdateDatabase>XML/DJSHAfsharid_Buildings.xml</UpdateDatabase>
       <UpdateDatabase>XML/DJSHAfsharid_Civilization.xml</UpdateDatabase>
@@ -117,8 +107,6 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
       <UpdateDatabase>XML/DJSHAfsharid_GameText.xml</UpdateDatabase>
       <UpdateDatabase>XML/DJSHAfsharid_Music.xml</UpdateDatabase>
       <UpdateDatabase>XML/DJSHAfsharid_Jazayerchi.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Toopchi.xml</UpdateDatabase>
-      <UpdateDatabase>XML/Saffron_FontIcon.xml</UpdateDatabase>
       <UpdateDatabase>Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</UpdateDatabase>
       <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions GameText.xml</UpdateDatabase>
       <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.xml</UpdateDatabase>
