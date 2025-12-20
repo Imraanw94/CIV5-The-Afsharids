@@ -3,23 +3,24 @@
 --==========================================================================================================================	
 -- IconTextureAtlases
 --------------------------------------------------------------------------------------------------------------------------
-INSERT INTO IconTextureAtlases 
-		(Atlas, 							IconSize, 	Filename, 							IconsPerRow, 	IconsPerColumn)
-VALUES	('MC_AFSHARIDS_ATLAS',				256, 		'MC_AFSHARIDS_256.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				128, 		'MC_AFSHARIDS_128.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				80, 		'MC_AFSHARIDS_80.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				64, 		'MC_AFSHARIDS_64.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				48, 		'MC_AFSHARIDS_48.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				45, 		'MC_AFSHARIDS_45.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				32, 		'MC_AFSHARIDS_32.dds',				2,				2),
-		('MC_AFSHARIDS_ATLAS',				24, 		'MC_AFSHARIDS_24.dds',				2,				2),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		128, 		'MC_AFSHARIDS_ALPHA_128.dds',		1,				1),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		64, 		'MC_AFSHARIDS_ALPHA_64.dds',		1,				1),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		48, 		'MC_AFSHARIDS_ALPHA_48.dds',		1,				1),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		32, 		'MC_AFSHARIDS_ALPHA_32.dds',		1,				1),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		24, 		'MC_AFSHARIDS_ALPHA_24.dds',		1,				1),
-		('MC_AFSHARIDS_ALPHA_ATLAS',		16, 		'MC_AFSHARIDS_ALPHA_16.dds',		1,				1),
-		('MC_AFSHARID_SAVARAN_FLAG',		32, 		'MC_SavaranUnitFlag_32.dds',		1,				1),
-		('MC_AFSHARID_JAZAYERCHIHA_FLAG',	32, 		'MC_JazayerchihaUnitFlag_32.dds',	1,				1);
+INSERT INTO IconTextureAtlases
+    (Atlas, IconSize, Filename, IconsPerRow, IconsPerColumn)
+VALUES ('CIV_DJSH_AFSHARID_ATLAS', 256, 'Afsharid_Icons256.dds', 8, 8),
+       ('CIV_DJSH_AFSHARID_ATLAS', 128, 'Afsharid_Icons128.dds', 8, 8),
+       ('CIV_DJSH_AFSHARID_ATLAS', 80, 'Afsharid_Icons80.dds', 8, 8),
+       ('CIV_DJSH_AFSHARID_ATLAS', 64, 'Afsharid_Icons64.dds', 8, 8),
+       ('CIV_DJSH_AFSHARID_ATLAS', 45, 'Afsharid_Icons45.dds', 8, 8),
+       ('CIV_DJSH_AFSHARID_ATLAS', 32, 'Afsharid_Icons32.dds', 8, 8),
+       ('ALPHA_DJSH_AFSHARID', 256, 'AlphaAfsharid256.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 128, 'AlphaAfsharid128.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 80, 'AlphaAfsharid80.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 64, 'AlphaAfsharid64.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 48, 'AlphaAfsharid48.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 45, 'AlphaAfsharid45.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 32, 'AlphaAfsharid32.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 24, 'AlphaAfsharid24.dds', 1, 1),
+       ('ALPHA_DJSH_AFSHARID', 16, 'AlphaAfsharid16.dds', 1, 1),
+       ('MC_AFSHARID_SAVARAN_FLAG', 32, 'MC_SavaranUnitFlag_32.dds', 1, 1),
+       ('ALPHA_DJSH_JAZAYERCHI', 32, 'AlphaJazayerchi.dds', 1, 1);
 --==========================================================================================================================	
 --==========================================================================================================================	
