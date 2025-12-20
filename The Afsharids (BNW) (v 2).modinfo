@@ -101,10 +101,7 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
     <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</File>
-    <File md5="A9F0E576BEF46ECEB89379C8E5CEF79F" import="0">XML/DJSHAfsharid_CIV5Leader_NaderShah.xml</File>
-    <File md5="1099836EB854196CC9012AF6DE5C188B" import="0">XML/DJSHAfsharid_CIV5Traits.xml</File>
     <File md5="F1A936D81BA224579522E513334C9AB2" import="0">XML/DJSHAfsharid_Music.xml</File>
-    <File md5="623CD152ECF75ECB9325818BC18DADC4" import="0">XML/DJSHAfsharid_Diplomacy.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
