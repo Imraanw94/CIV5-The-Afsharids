@@ -25,7 +25,9 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
     <ReloadUnitSystem>1</ReloadUnitSystem>
   </Properties>
-  <Dependencies />
+    <Dependencies>
+        <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="0" maxversion="999" title="(2) Vox Populi" />
+    </Dependencies>
   <References>
     <Mod id="7fdd72a5-d4ae-441c-bc4e-2e3d2a26cff4" minversion="0" maxversion="999" title="Ethnic Units" />
     <Mod id="36e88483-48fe-4545-b85f-bafc50dde315" minversion="0" maxversion="999" title="Yet (not) Another Earth Maps Pack" />
@@ -67,7 +69,7 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="46275223A207FB91A15A495C05F6C4A7" import="1">Art/Models/Savaran e Saltanati/er_savaran_horse.dds</File>
     <File md5="8DA9C93374A03EF5708980D97134694B" import="1">Art/Models/Savaran e Saltanati/er_savaran_sref.dds</File>
     <File md5="AC41C06BA721315512F26433220FEDF7" import="1">Art/Models/Savaran e Saltanati/no_gloss.dds</File>
-    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">Art/Models/AlphaJazayerchi.dds</File>
+    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">Art/Models/sv_MC_Jazayerchi.dds</File>
     <File md5="F6280188C57D02E7EB8DC1E5333188E6" import="1">Art/Models/JazayerchiUnitFlag_32.dds</File>
     <File md5="51C947D821D60D243F3DD39D529EED7D" import="1">Art/Models/MC_SavaranUnitFlag_32.dds</File>
     <File md5="B394447485F68C8A892E19640978DFFC" import="1">Art/Models/sv_MC_Savaran.dds</File>
@@ -85,8 +87,8 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="306DCDFF3E47B191B13175DF544D888B" import="0">Core/Text/MC_Afsharids_Text.xml</File>
     <File md5="78C66B52ED0D270E34618C19A3FD3DE6" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
     <File md5="7D5DD17E315F4B03699C806F15A61F95" import="0">Core/Units/MC_Afsharids_Units.sql</File>
-    <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="53BC0C44BE53F3EA31527A9B125A2B68" import="0">Lua/Afsharid Functions.lua</File>
+    <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
   </Files>

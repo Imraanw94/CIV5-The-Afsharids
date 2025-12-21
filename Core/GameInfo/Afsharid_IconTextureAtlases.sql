@@ -20,6 +20,6 @@ VALUES ('MC_AFSHARIDS_ATLAS', 256, 'MC_AFSHARIDS_256.dds', 2, 2),
        ('MC_AFSHARIDS_ALPHA_ATLAS', 24, 'MC_AFSHARIDS_ALPHA_24.dds', 1, 1),
        ('MC_AFSHARIDS_ALPHA_ATLAS', 16, 'MC_AFSHARIDS_ALPHA_16.dds', 1, 1),
        ('MC_AFSHARID_SAVARAN_FLAG', 32, 'MC_SavaranUnitFlag_32.dds', 1, 1),
-       ('MC_AFSHARID_JAZAYERCHIHA_FLAG', 32, 'MC_JazayerchihaUnitFlag_32.dds', 1, 1);
+       ('MC_AFSHARID_JAZAYERCHIHA_FLAG', 32, 'JazayerchiUnitFlag_32.dds', 1, 1);
 --==========================================================================================================================	
 --==========================================================================================================================	

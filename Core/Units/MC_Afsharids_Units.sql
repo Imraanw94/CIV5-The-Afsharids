@@ -16,7 +16,7 @@ SELECT 'UNIT_DJSH_JAZAYERCHI', Class, 'UNITCOMBAT_MELEE', Cost, PrereqTech, Comb
        MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, CombatLimit, GoldenAgeTurns, XPValueAttack, XPValueDefense, Conscription, MoveRate,
        'ART_DEF_UNIT_DJSH_JAZAYERCHI', 'MC_AFSHARID_JAZAYERCHIHA_FLAG', 0, 'MC_AFSHARIDS_ATLAS', 5
 FROM Units
-WHERE (Type = 'UNIT_SPANISH_TERCIO');
+WHERE (Type = 'UNIT_TERCIO');
 
 INSERT INTO Units
 (Type, Class, Cost, Range, PrereqTech, Combat, RangedCombat, Moves, FaithCost, RequiresFaithPurchaseEnabled,
@@ -39,7 +39,7 @@ WHERE (Type = 'UNIT_LANCER');
 INSERT INTO Unit_AITypes
 			(UnitType, 							UnitAIType)
 SELECT		'UNIT_DJSH_JAZAYERCHI', 	UnitAIType
-FROM Unit_AITypes WHERE (UnitType = 'UNIT_SPANISH_TERCIO');
+FROM Unit_AITypes WHERE (UnitType = 'UNIT_TERCIO');
 
 INSERT INTO Unit_AITypes
 			(UnitType, 						UnitAIType)
@@ -52,7 +52,7 @@ FROM Unit_AITypes WHERE (UnitType = 'UNIT_LANCER');
 INSERT INTO Unit_ClassUpgrades
 			(UnitType, 							UnitClassType)
 SELECT		'UNIT_DJSH_JAZAYERCHI', 	UnitClassType
-FROM Unit_ClassUpgrades WHERE (UnitType = 'UNIT_SPANISH_TERCIO');
+FROM Unit_ClassUpgrades WHERE (UnitType = 'UNIT_TERCIO');
 
 INSERT INTO Unit_ClassUpgrades
 			(UnitType, 						UnitClassType)
@@ -64,7 +64,7 @@ FROM Unit_ClassUpgrades WHERE (UnitType = 'UNIT_LANCER');
 INSERT INTO Unit_Flavors
 			(UnitType,							FlavorType, Flavor)
 SELECT		'UNIT_DJSH_JAZAYERCHI', 	FlavorType, Flavor
-FROM Unit_Flavors WHERE (UnitType = 'UNIT_SPANISH_TERCIO');
+FROM Unit_Flavors WHERE (UnitType = 'UNIT_TERCIO');
 
 INSERT INTO Unit_Flavors
 			(UnitType,						FlavorType, Flavor)
@@ -87,7 +87,7 @@ VALUES ('UNIT_MC_AFSHARID_SAVARAN', 'PROMOTION_NO_DEFENSIVE_BONUSES'),
 INSERT INTO UnitGameplay2DScripts
 (UnitType, 										SelectionSound, FirstSelectionSound)
 SELECT		'UNIT_DJSH_JAZAYERCHI', 	SelectionSound, FirstSelectionSound
-FROM UnitGameplay2DScripts WHERE (UnitType = 'UNIT_SPANISH_TERCIO');
+FROM UnitGameplay2DScripts WHERE (UnitType = 'UNIT_TERCIO');
 
 INSERT INTO UnitGameplay2DScripts
 (UnitType, 									SelectionSound, FirstSelectionSound)
