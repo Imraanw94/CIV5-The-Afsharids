@@ -43,23 +43,20 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
   </References>
   <Blocks />
   <Files>
-    <File md5="C436BAADBD90531DB0014D8631350901" import="1">Art/Atlases/Afsharid_Icons32.dds</File>
-    <File md5="DAB928171D729DB4129B81009FDFE736" import="1">Art/Atlases/Afsharid_Icons45.dds</File>
-    <File md5="6EFF74C0DE1564CD026058D60259C60B" import="1">Art/Atlases/Afsharid_Icons64.dds</File>
-    <File md5="7AA60508B6A970329B1C5281FEB6A9C0" import="1">Art/Atlases/Afsharid_Icons80.dds</File>
-    <File md5="40FBE7B1BDA44C92F9BEDBF6FD19B26C" import="1">Art/Atlases/Afsharid_Icons128.dds</File>
-    <File md5="0E2FB2C4C333891C63B0F6D80CB5E4B0" import="1">Art/Atlases/Afsharid_Icons256.dds</File>
-    <File md5="A23DD8313A01BDC1A00ED79378B8D34D" import="1">Art/Atlases/AlphaAfsharid16.dds</File>
-    <File md5="509AD01904ECE673F88A2AA63F8258C0" import="1">Art/Atlases/AlphaAfsharid24.dds</File>
-    <File md5="B99F90757A141C9823D245212789E861" import="1">Art/Atlases/AlphaAfsharid32.dds</File>
-    <File md5="09D7CAAA5B170EFE45413738436B0AD0" import="1">Art/Atlases/AlphaAfsharid45.dds</File>
-    <File md5="6875CF7323BF2CA8A1DE38708028237B" import="1">Art/Atlases/AlphaAfsharid48.dds</File>
-    <File md5="3B4C9336BE509CA1C6C0F90D5238562E" import="1">Art/Atlases/AlphaAfsharid64.dds</File>
-    <File md5="EBC6EEF1BDA504D121179682854DAC08" import="1">Art/Atlases/AlphaAfsharid80.dds</File>
-    <File md5="F204A1690840E8E30CFF6EBAA232D013" import="1">Art/Atlases/AlphaAfsharid128.dds</File>
-    <File md5="25F94169B9B35B454EE192387F286ED4" import="1">Art/Atlases/AlphaAfsharid256.dds</File>
-    <File md5="25F94169B9B35B454EE192387F286ED4" import="1">Art/Atlases/MC_Afsharids_Atlas_128.dds</File>
-    <File md5="92DEF8C50C97528F5B0751ACAD61A296" import="1">Art/Atlases/Nadershah_diplo.dds</File>
+    <File md5="E8DA4C9F8BBDBBA4FD017009D6CFAEC2" import="1">Art/Atlases/MC_Afsharids_32.dds</File>
+    <File md5="0EC8B69608149298F0093F4B81CB482F" import="1">Art/Atlases/MC_Afsharids_45.dds</File>
+    <File md5="DFA698883E78A8555162C742C6C138A2" import="1">Art/Atlases/MC_Afsharids_48.dds</File>
+    <File md5="505ED75E7BFABB64DD1C831490D07BE7" import="1">Art/Atlases/MC_Afsharids_64.dds</File>
+    <File md5="81823E58E35BB503A4A280BBE2031985" import="1">Art/Atlases/MC_Afsharids_80.dds</File>
+    <File md5="D0DA5641551EE26227F2B4EF5227EFA7" import="1">Art/Atlases/MC_Afsharids_128.dds</File>
+    <File md5="6B9798EB460B138AFC042313FE9D76C4" import="1">Art/Atlases/MC_Afsharids_256.dds</File>
+    <File md5="143BB1011558238B785296C1EDF9726E" import="1">Art/Atlases/MC_Afsharids_Alpha_24.dds</File>
+    <File md5="4970D81CF135119B1C8CAB01CDE4EBDE" import="1">Art/Atlases/MC_Afsharids_Alpha_32.dds</File>
+    <File md5="9F13202B8118C1E8B923C428DA45B8F1" import="1">Art/Atlases/MC_Afsharids_Alpha_48.dds</File>
+    <File md5="043A471603B24370CBE35A5B1D32D28A" import="1">Art/Atlases/MC_Afsharids_Alpha_64.dds</File>
+    <File md5="06F5EF26CC17345FC5C49A7ECA0B2490" import="1">Art/Atlases/MC_Afsharids_Alpha_128.dds</File>
+    <File md5="0226A2130A2D4C6A481678833578C8BB" import="1">Art/Atlases/MC_Afsharids_Alpha_256.dds</File>
+    <File md5="A8E816579A2AC30351224EC2F15F7E5E" import="1">Art/Atlases/MC_Afsharids_Atlas_128.dds</File>
     <File md5="AFA7199461B4CD914AC53EA437E199B5" import="1">Art/Models/Jazayerchi/Streltsy_blue_cap.fxsxml</File>
     <File md5="9D3EA09EE5F6BA57C68D0C52FFC47523" import="1">Art/Models/Jazayerchi/Streltsy_blue_cap.gr2</File>
     <File md5="C1AA8E0CB998594861EA22CDBEF5A8FB" import="1">Art/Models/Jazayerchi/Streltsy_blue_cap_diff.dds</File>

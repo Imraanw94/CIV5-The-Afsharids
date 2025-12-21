@@ -10,7 +10,7 @@ VALUES ('LEADER_DJSH_NADER_SHAH', 'TXT_KEY_LEADER_DJSH_NADER_SHAH',
         'TXT_KEY_CIVILOPEDIA_LEADERS_DJSH_NADER_SHAH', 'Afsharid_Scene.xml', 8,
         4, 3, 8, 5, 2, 4,
         5, 5, 5, 3, 4, 6,
-        'CIV_DJSH_AFSHARID_ATLAS', 1);
+        'MC_AFSHARIDS_ATLAS', 1);
 
 --==========================================================================================================================	
 -- Diplomacy_Responses

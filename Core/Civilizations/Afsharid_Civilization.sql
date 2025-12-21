@@ -6,8 +6,8 @@ INSERT INTO Civilizations
  ArtStyleSuffix, ArtStylePrefix, IconAtlas, PortraitIndex, AlphaIconAtlas, SoundtrackTag, MapImage, DawnOfManQuote, DawnOfManImage)
 SELECT 'CIVILIZATION_DJSH_AFSHARID', 'TXT_KEY_CIV_DJSH_AFSHARID_DESC', 'TXT_KEY_CIV_DJSH_AFSHARID_SHORT_DESC',
        'TXT_KEY_DJSH_AFSHARID_ADJECTIVE', 'TXT_KEY_CIV5_DJSH_AFSHARID_TEXT', 'TXT_KEY_CIV5_DJSH_AFSHARID',
-       'PLAYERCOLOR_DJSH_AFSHARID', ArtDefineTag, ArtStyleType, ArtStyleSuffix, ArtStylePrefix, 'CIV_DJSH_AFSHARID_ATLAS', 0,
-       'ALPHA_DJSH_AFSHARID', 'Persia', 'MapAfsharid512.dds', 'TXT_KEY_CIV5_DAWN_DJSH_NADER_SHAH_TEXT',
+       'PLAYERCOLOR_DJSH_AFSHARID', ArtDefineTag, ArtStyleType, ArtStyleSuffix, ArtStylePrefix, 'MC_AFSHARIDS_ATLAS', 0,
+       'MC_AFSHARIDS_ALPHA_ATLAS', 'Persia', 'MapAfsharid512.dds', 'TXT_KEY_CIV5_DAWN_DJSH_NADER_SHAH_TEXT',
        'Afsharid_DOM.dds'
 FROM Civilizations
 WHERE (Type = 'CIVILIZATION_PERSIA');
