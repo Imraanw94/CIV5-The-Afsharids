@@ -82,49 +82,30 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="2ABA266DF894B7114D7FE480B375FD07" import="0">Core/Art/MC_SavaranArtDef.sql</File>
     <File md5="7DD13575C8A21113D41A547049922DE4" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
     <File md5="7DD13575C8A21113D41A547049922DE4" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
+    <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">Core/GameInfo/Afsharid_CIV5IconTextureAtlases.xml</File>
+    <File md5="F1A936D81BA224579522E513334C9AB2" import="0">Core/GameInfo/DJSHAfsharid_Music.xml</File>
     <File md5="44C6F060D94A05180601080C7A263E21" import="0">Core/Leaders/Afsharid_Leader.sql</File>
     <File md5="306DCDFF3E47B191B13175DF544D888B" import="0">Core/Text/MC_Afsharids_Text.xml</File>
     <File md5="78C66B52ED0D270E34618C19A3FD3DE6" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
     <File md5="7D5DD17E315F4B03699C806F15A61F95" import="0">Core/Units/MC_Afsharids_Units.sql</File>
     <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="53BC0C44BE53F3EA31527A9B125A2B68" import="0">Lua/Afsharid Functions.lua</File>
-
-    <File md5="D329446ADD5B2BE93DEF56F77B5593CD" import="0">Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</File>
-    <File md5="8A510E1C861CCF18F415D8940B2D95BE" import="0">Mod Support for Afsharids/DJSHAfsharid Mod Support Gametext.xml</File>
-    <File md5="E7A21A32B8A58C0CC14D294E2231C2E3" import="0">Mod Support for Afsharids/DJSHAfsharid Mod Support.sql</File>
-    <File md5="9A95B0991A1078E8AEFEC9A0BD2E1024" import="0">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions GameText.xml</File>
-    <File md5="810CFEAE0B2A5A2128F591CFF685AC36" import="1">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.lua</File>
-    <File md5="36CBB12420FAAE7801E4FDA33F6A0AAE" import="0">Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.xml</File>
-    <File md5="E8C10A839BD6A328624439FCB280B43A" import="0">Mod Support for Afsharids/Events/DJSHAfsharid Events.xml</File>
-    <File md5="5AB9CCEAD3A7F016E0F5397EAA197CB8" import="0">Mod Support for Afsharids/Events/DJSHAfsharid Events GameText.xml</File>
-    <File md5="8ADDEA8CE49EDEEEDD87D86C67079248" import="1">Mod Support for Afsharids/Events/DJSHAfsharid Events.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
-    <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</File>
-    <File md5="F1A936D81BA224579522E513334C9AB2" import="0">XML/DJSHAfsharid_Music.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
       <UpdateDatabase>Core/Art/Afsharid_Scene.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Diplomacy.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Buildings.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Civilization.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5colors.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5IconTextureAtlases.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5Leader_NaderShah.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5Traits.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5UnitPromotions.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_CIV5Units.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_GameText.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Music.xml</UpdateDatabase>
-      <UpdateDatabase>XML/DJSHAfsharid_Jazayerchi.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/Civilization Appropriate Great General and Great Admiral Names.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions GameText.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/Decisions/DJSHAfsharid Decisions.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/Events/DJSHAfsharid Events GameText.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/Events/DJSHAfsharid Events.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/DJSHAfsharid Mod Support Gametext.xml</UpdateDatabase>
-      <UpdateDatabase>Mod Support for Afsharids/DJSHAfsharid Mod Support.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Art/MC_JazayerchiArtDef.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Art/MC_SavaranArtDef.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Buildings/Afsharid_Buildings.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Civilizations/Afsharid_Civilizations.sql</UpdateDatabase>
+      <UpdateDatabase>Core/GameInfo/Afsharid_IconTextureAtlases.sql</UpdateDatabase>
+      <UpdateDatabase>Core/GameInfo/DJSHAfsharid_Music.xml</UpdateDatabase>
+      <UpdateDatabase>Core/Leaders/Afsharid_Leader.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Text/DJSHAfsharid_GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Core/Units/MC_Afsharids_UnitPromotions.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Units/MC_Afsharids_Units.sql</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>

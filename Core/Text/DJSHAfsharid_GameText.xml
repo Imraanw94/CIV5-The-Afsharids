@@ -288,53 +288,62 @@
 			<Text>Afsharid Luxuries Trait</Text>
 		</Row>
 
-		<!-- UNITS -->
-		<Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI">
-			<Text>Jazayerchi</Text>
-		</Row>
-		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
-			<Text>During the Afsharid period, reforms were undertaken in the infantry arm where the corps was divided into three main components. The jazayerchi in the first rank, equipped with the best and heaviest form of musket available, namely the jazayer. The qarachurlu would be the rear ranks of the musketeers in the army firing their muskets after the jazayerchi. Finally there were the piyadegan who were armed with swords and spears, providing a specialised tool in the hand-to-hand fighting that would require their particular skills. These reforms structured the Persian infantry into a deadly force which could articulate itself appropriately in various circumstances.[NEWLINE][NEWLINE]The division of the Persian infantry gives us clues concerning their particular firing methods also. Dividing the musketeers into the jazayerchi who would fire first and then the qarachurlu who would fire subsequently strongly implies a fire-by-rank system of at least two lines deep. This is in addition to the description of various battles which describe the Persian infantry firing on mass in a highly disciplined manner and continuing to fire repeated salvoes. In the Persian army under Nader particular attention was given to personal marksmanship.[NEWLINE][NEWLINE]The best description of these troops comes from the account by Abraham of Crete’s account of Nader’s coronation in 1736: “They held their very large firearms in their hands. Each of the guns weighed more than fifteen okka (an okka was equivalent to 2.83lb). They held their arms with the barrels pointing upwards. Half of each barrel was decorated with golden rings, the other half with silver rings. They leaned on the guns as if they were rods. On their heads they wore felt hats. . . [on which] there were the words Allah-yallah written in three ways.”</Text>
-		</Row>
-		<Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
-			<Text>The Jazayerchi replaces the Musketman. Unlike the Musketman, it has 3 [ICON_MOVES] Movement Points. Additionally, its flanking attack bonus is increased by 50%. Mounted units within two tiles gain a +50% flanking attack bonus as well. Combine this fast infantry unit with mounted units to effectively flank the enemy and gain a large attack bonus!</Text>
-		</Row>
-		<Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
-			<Text>A more mobile musketman replacement enabling itself and mounted units within two tiles to flank 50% more effectively.</Text>
-		</Row>
+        <!--=============================================================-->
+        <!-- Unique Unit 1 - - - - - - - - - - - - - - - - - - - - - - - -->
+        <!--=============================================================-->
+        <Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI">
+            <Text>Jazayerchi</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
+            <Text>Replaces the Musketman. When starting a turn next to a mounted unit, both units receive +1 [ICON_MOVES] Movement and +10% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
+            <Text>The Jazayerchi is a mid-game infantry unit unique to the Afsharids. It is slightly stronger, but also more expensive, than the Musketman which it replaces. In addition to this, the Jazayerchi and any mounted unit which it starts a turn adjacent to will begin the turn with +1 [ICON_MOVES] Move and +10% [ICON_STRENGTH] Combat Strength. Train early and use the Jazayerchi alongside your mounted units for devastating impact.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_HELP_EE">
+            <Text>Replaces the Line Infantry. When starting a turn next to a mounted unit, both units receive +1 [ICON_MOVES] Movement and +10% [ICON_STRENGTH] Strength. Only the Afsharids may build it.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_STRATEGY_EE">
+            <Text>The Jazayerchi is a mid-game infantry unit unique to the Afsharids. It is slightly stronger, but also more expensive, than the Line Infantry which it replaces. In addition to this, the Jazayerchi and any mounted unit which it starts a turn adjacent to will begin the turn with +1 [ICON_MOVES] Move and +10% [ICON_STRENGTH] Combat Strength. Train early and use the Jazayerchi alongside your mounted units for devastating impact.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
+            <Text>The Jazayerchi were a group of elite infantry musketeers of Nader Shah’s army. They wielded the Jazayer, a flintlock musket. It was of a much heavier calibre than their European counterparts and consequently had a greater range as well as improved accuracy. It was loaded using a horn rather than a paper cartridge, meaning it took longer to reload than its European equivalents. Units engaged in training several hours every day, with a clear emphasis given to drilling of the soldiers. Nader shaped the corps personally, taking individual command of them in battle. Although the Jazayerchi were an infantry corps they usually campaigned on mounts and occasionally fought as mounted troops also. They were used to achieve the hardest and most crucial tactical tasks due to their high quality as elite fighting troops, proving their worth in many battles including Mihmandust, Murche-Khort, Kirkuk, Yeghevard, Karnal and Kars.</Text>
+        </Row>
 
-		<Row Tag="TXT_KEY_UNIT_DJSH_TOOPCHI">
-			<Text>Toopchi</Text>
-		</Row>
-		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_TOOPCHI_TEXT">
-			<Text>Afsharid Imperial Persian Heavy Artillery Cannons were called “Toop” and the Heavy Artillerymen were called “Toopchi”. By the early 1740s Nader had created two powerful forces of siege artillery: one based on Kermanshah in the west, and the other stored at Merv in the north-east. On the campaign in Ottoman Iraq in 1743 Nader took with him (though they marched separately from the main army) a new siege train of 116 heavy cannons and 230 mortars, the latter for bombarding the interior of cities under siege. Contemporary illustrations show his troops using wheeled field artillery in battle, and their use is confirmed in the written sources.</Text>
-		</Row>
-		<Row Tag="TXT_KEY_UNIT_DJSH_TOOPCHI_STRATEGY">
-			<Text>The Toopchi replaces the Cannon. Unlike the Cannon, it does not need to set up to attack. It also starts with Bombardment I, granting a bonus versus land units. This allows access to promotions normally not available to siege units (and sooner as well). However, the downside of this unit is that it has a severe [ICON_STRENGTH] Defensive penalty.</Text>
-		</Row>
-		<Row Tag="TXT_KEY_UNIT_HELP_DJSH_TOOPCHI">
-			<Text>Does not need to set up to attack. Starts with Bombardment I. -50% [ICON_STRENGTH] Defense.</Text>
-		</Row>
+        <!--=============================================================-->
+        <!-- Unique Unit 2 - - - - - - - - - - - - - - - - - - - - - - - -->
+        <!--=============================================================-->
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN">
+            <Text>Savaran e Saltanati</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP">
+            <Text>Knight replacement unique to the Afsharids. +20% [ICON_STRENGTH] Combat Strength when flanking, and a smaller penalty when attacking cities.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY">
+            <Text>The Savaran e Saltanati is a devastating mounted unit unique to the Afsharids. In addition to having a smaller penalty against cities than the Knight, which it replaces, the Savaran e Saltanati is also much stronger when flanking - making the unit extremely versatile for whatever you need.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP_EE">
+            <Text>Cuirassier replacement unique to the Afsharids. +20% [ICON_STRENGTH] Combat Strength when flanking, and a smaller penalty when attacking cities.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY_EE">
+            <Text>The Savaran e Saltanati is a devastating mounted unit unique to the Afsharids. In addition to having a smaller penalty against cities than the Cuirassier, which it replaces, the Savaran e Saltanati is also much stronger when flanking - making the unit extremely versatile for whatever you need.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_PEDIA">
+            <Text>Savaran e Saltanati, translated as Royal Cavalry, were the most prestigious cavalry units belonging to the State and the Shah’s personal guard. The Afsharid, Jalayerid, Qajarid clans were used as the main pools of recruitment as well as the Shahsevan of Azerbaijan, and Iranian tribes of Western Iran. Elements within the Savaran-e Sepah-e Khorasan, which served as the shock cavalry of the Afsharid’s, were occasionally promoted by Nader Shah to the Savaran e Saltanati.</Text>
+        </Row>
 
 		<!-- PROMOTIONS -->
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI">
-			<Text>Persian Jazayer</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_HELP">
-			<Text>+1 [ICON_MOVES] Movement.</Text>
-		</Row>
-
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_2">
-			<Text>Jazayerchi's Support</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_JAZAYERCHI_2_HELP">
-			<Text>+50% Flank attack bonus.</Text>
-		</Row>
-
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_TOOPCHI">
-			<Text>Afsharid Mortar</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_DJSH_AFSHARID_TOOPCHI_HELP">
-			<Text>Does not need to set up to attack. -50% Defense.</Text>
-		</Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS">
+            <Text>Mixed arms</Text>
+        </Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS_HELP">
+            <Text>+1 [ICON_MOVES] Movement and 10% [ICON_STRENGTH] Combat Strength.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING">
+            <Text>Flanking (20)</Text>
+        </Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING_HELP">
+            <Text>+20% [ICON_STRENGTH] Combat Strength while flanking.</Text>
+        </Row>
 	</Language_en_US>
 </GameData>
