@@ -14,7 +14,7 @@ SELECT 'UNIT_DJSH_JAZAYERCHI', Class, 'UNITCOMBAT_MELEE', Cost, PrereqTech, Comb
        'TXT_KEY_UNIT_DJSH_JAZAYERCHI', 'TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI', 'TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY',
        'TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT', ShowInPedia, Pillage, OneShotTourism, OneShotTourismPercentOthers, AdvancedStartCost, WorkRate,
        MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, CombatLimit, GoldenAgeTurns, XPValueAttack, XPValueDefense, Conscription, MoveRate,
-       'ART_DEF_UNIT_DJSH_JAZAYERCHI', 'MC_AFSHARID_JAZAYERCHIHA_FLAG', 0, 'MC_AFSHARIDS_ATLAS', 5
+       'ART_DEF_UNIT_DJSH_JAZAYERCHI', 'MC_AFSHARID_JAZAYERCHI_FLAG', 0, 'MC_AFSHARIDS_ATLAS', 5
 FROM Units
 WHERE (Type = 'UNIT_TERCIO');
 
