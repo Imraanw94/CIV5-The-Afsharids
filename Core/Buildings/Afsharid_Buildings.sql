@@ -59,3 +59,66 @@ VALUES ('BUILDING_DJSH_AFSHARID_DUMMY_1', 'RESOURCE_GOLD', 1),
        ('BUILDING_DJSH_AFSHARID_DUMMY_5', 'RESOURCE_PEARLS', 1),
        ('BUILDING_DJSH_AFSHARID_DUMMY_6', 'RESOURCE_JEWELRY', 1),
        ('BUILDING_DJSH_AFSHARID_DUMMY_7', 'RESOURCE_IVORY', 1);
+
+DROP TABLE IF EXISTS Afsharid_WorkshopTemplate;
+CREATE TEMP TABLE Afsharid_WorkshopTemplate AS
+SELECT * FROM Buildings WHERE Type = 'BUILDING_WORKSHOP';
+UPDATE Afsharid_WorkshopTemplate
+SET Type = 'BUILDING_DJSH_AFSHARID_KARKHANE',
+    BuildingClass = 'BUILDINGCLASS_WORKSHOP',
+    Description = 'TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE',
+    Civilopedia = 'TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_PEDIA',
+    Help = 'TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_HELP';
+INSERT INTO Buildings SELECT * FROM Afsharid_WorkshopTemplate;
+DROP TABLE Afsharid_WorkshopTemplate;
+
+INSERT INTO Building_YieldChanges (BuildingType, YieldType, Yield)
+SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', YieldType, Yield
+FROM Building_YieldChanges WHERE BuildingType = 'BUILDING_WORKSHOP';
+
+INSERT INTO Building_ClassesNeededInCity (BuildingType, BuildingClassType, NumBuildingNeeded)
+SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', BuildingClassType, NumBuildingNeeded
+FROM Building_ClassesNeededInCity WHERE BuildingType = 'BUILDING_WORKSHOP';
+
+INSERT INTO Building_PrereqBuildingClasses (BuildingType, BuildingClassType, NumBuildingNeeded)
+SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', BuildingClassType, NumBuildingNeeded
+FROM Building_PrereqBuildingClasses WHERE BuildingType = 'BUILDING_WORKSHOP';
+
+INSERT INTO Building_Flavors (BuildingType, FlavorType, Flavor)
+SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', FlavorType, Flavor
+FROM Building_Flavors WHERE BuildingType = 'BUILDING_WORKSHOP';
+
+INSERT INTO Building_ResourceQuantity (BuildingType, ResourceType, Quantity)
+SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', ResourceType, Quantity
+FROM Building_ResourceQuantity WHERE BuildingType = 'BUILDING_WORKSHOP';
+
+INSERT INTO Building_ResourceQuantity (BuildingType, ResourceType, Quantity)
+VALUES ('BUILDING_DJSH_AFSHARID_KARKHANE', 'RESOURCE_DJSH_CARPETS', 1);
+
+DROP TABLE IF EXISTS Afsharid_GrandTempleTemplate;
+CREATE TEMP TABLE Afsharid_GrandTempleTemplate AS
+SELECT * FROM Buildings WHERE Type = 'BUILDING_GRAND_TEMPLE';
+UPDATE Afsharid_GrandTempleTemplate
+SET Type = 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE',
+    BuildingClass = 'BUILDINGCLASS_GRAND_TEMPLE',
+    Description = 'TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE',
+    Civilopedia = 'TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_PEDIA',
+    Help = 'TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_HELP';
+INSERT INTO Buildings SELECT * FROM Afsharid_GrandTempleTemplate;
+DROP TABLE Afsharid_GrandTempleTemplate;
+
+INSERT INTO Building_YieldChanges (BuildingType, YieldType, Yield)
+SELECT 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE', YieldType, Yield
+FROM Building_YieldChanges WHERE BuildingType = 'BUILDING_GRAND_TEMPLE';
+
+INSERT INTO Building_ClassesNeededInCity (BuildingType, BuildingClassType, NumBuildingNeeded)
+SELECT 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE', BuildingClassType, NumBuildingNeeded
+FROM Building_ClassesNeededInCity WHERE BuildingType = 'BUILDING_GRAND_TEMPLE';
+
+INSERT INTO Building_PrereqBuildingClasses (BuildingType, BuildingClassType, NumBuildingNeeded)
+SELECT 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE', BuildingClassType, NumBuildingNeeded
+FROM Building_PrereqBuildingClasses WHERE BuildingType = 'BUILDING_GRAND_TEMPLE';
+
+INSERT INTO Building_Flavors (BuildingType, FlavorType, Flavor)
+SELECT 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE', FlavorType, Flavor
+FROM Building_Flavors WHERE BuildingType = 'BUILDING_GRAND_TEMPLE';

@@ -3,14 +3,15 @@
   <Properties>
     <Name>The Afsharids (BNW)</Name>
     <Teaser>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).</Teaser>
-    <Description>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).[NEWLINE][NEWLINE]
+    <Description>This mod adds the Afsharids to the game as a playable civilization. Requires Vox Populi 5.5.1 and Brave New World (DLC).[NEWLINE][NEWLINE]
 Leader: Nader Shah[NEWLINE][NEWLINE]
 UA: Sack of Delhi - Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. 33% chance that a random precious luxury, including the unique Saffron luxury, will be gained when capturing a City.[NEWLINE][NEWLINE]
-UU: Jazayerchi. Replaces the Musketman. Unlike the Musketman, it has 3 [ICON_MOVES] Movement Points. Additionally, its flanking attack bonus is increased by 50%. Gunpowder and mounted units within two tiles gain a +50% flanking attack bonus as well. Combine this fast infantry unit with mounted units to effectively flank the enemy and gain a large attack bonus![NEWLINE][NEWLINE]
-UU: Toopchi. Replaces the Cannon. Unlike the Cannon, it does not need to set up to attack. It also starts with Bombardment I, granting a bonus versus land units. This allows access to promotions normally not available to siege units (and sooner as well). However, the downside of this unit is that it has a severe [ICON_STRENGTH] Defensive penalty.[NEWLINE][NEWLINE]
+UU: Jazayerchi. Replaces the Tercio. Gains +2 [ICON_STRENGTH] Combat Strength and, while adjacent to a mounted unit at the start of its turn, gains +1 [ICON_MOVES] Movement and +20% Combat Strength.[NEWLINE][NEWLINE]
+UU: Savaran e Saltanati. Replaces the Lancer. Gains +2 [ICON_STRENGTH] Combat Strength, is more expensive, can move after attacking, and suffers a smaller penalty when attacking cities. It also gains +20% [ICON_STRENGTH] Combat Strength when flanking.[NEWLINE][NEWLINE]
+UB: Karkhane. Replaces the Workshop and provides 1 copy of the Carpets luxury resource.[NEWLINE][NEWLINE]
+UNW: Grand Temple of Nader. Grants Gold and Culture whenever the Afsharids conquer a city after building it.[NEWLINE][NEWLINE]
 Credits:[NEWLINE]
-regalmanemperor: map image[NEWLINE]
-Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
+regalmanemperor: map image</Description>
     <Authors>DJSHenninger</Authors>
     <SpecialThanks>Civitar, regalmanemperor</SpecialThanks>
     <HideSetupGame>0</HideSetupGame>
@@ -25,9 +26,10 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <ReloadStrategicViewSystem>1</ReloadStrategicViewSystem>
     <ReloadUnitSystem>1</ReloadUnitSystem>
   </Properties>
-    <Dependencies>
-        <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="0" maxversion="999" title="(2) Vox Populi" />
-    </Dependencies>
+  <Dependencies>
+    <Mod id="d1b6328c-ff44-4b0d-aad7-c657f83610cd" minversion="152" maxversion="999" title="(1) Community Patch" />
+    <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="17" maxversion="999" title="(2) Vox Populi" />
+  </Dependencies>
   <References>
     <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="0" maxversion="999" title="(2) Vox Populi" />
     <Mod id="7fdd72a5-d4ae-441c-bc4e-2e3d2a26cff4" minversion="0" maxversion="999" title="Ethnic Units" />
@@ -70,42 +72,42 @@ Civitar: Toopchi unit model (uses elements from Wolfdog's Bombard)</Description>
     <File md5="46275223A207FB91A15A495C05F6C4A7" import="1">Art/Models/Savaran e Saltanati/er_savaran_horse.dds</File>
     <File md5="8DA9C93374A03EF5708980D97134694B" import="1">Art/Models/Savaran e Saltanati/er_savaran_sref.dds</File>
     <File md5="AC41C06BA721315512F26433220FEDF7" import="1">Art/Models/Savaran e Saltanati/no_gloss.dds</File>
-    <File md5="FF5EFFED7CD022886DC1347989D7EA36" import="1">Art/Models/sv_MC_Jazayerchi.dds</File>
+    <File md5="9B707F92972D210320647DDB9D4B7ED0" import="1">Art/Models/sv_MC_Jazayerchi.dds</File>
     <File md5="F6280188C57D02E7EB8DC1E5333188E6" import="1">Art/Models/JazayerchiUnitFlag_32.dds</File>
     <File md5="51C947D821D60D243F3DD39D529EED7D" import="1">Art/Models/MC_SavaranUnitFlag_32.dds</File>
     <File md5="B394447485F68C8A892E19640978DFFC" import="1">Art/Models/sv_MC_Savaran.dds</File>
-    <File md5="B0C2AF17A32F807EE7E389217AD8FAC0" import="1">Art/Scenes/Afsharid_DOM.dds</File>
+    <File md5="6A9E9368D9FC325F15AAF4A3DC11426D" import="1">Art/Scenes/Afsharid_DOM.dds</File>
     <File md5="107D233853525FCE24D8B0763611A46C" import="1">Art/Scenes/MapAfsharid512.dds</File>
-    <File md5="58F1994C53426A938728442A88020300" import="1">Art/Scenes/Afsharid_Scene.xml</File>
-    <File md5="A681E285BDBE94E30CDAD7A845E1A2BE" import="1">Core/Art/Afsharid_Scene.xml</File>
-    <File md5="73998C0ED5C8FBEEC9E755AEC8C423F3" import="0">Core/Art/MC_JazayerchiArtDef.sql</File>
+    <File md5="B053B4A8D78AC8A21EEADC89D832AC24" import="1">Core/Art/Afsharid_Scene.xml</File>
+    <File md5="08016177C7442AF766FC6F7E48F7686B" import="0">Core/Art/MC_JazayerchiArtDef.sql</File>
     <File md5="2ABA266DF894B7114D7FE480B375FD07" import="0">Core/Art/MC_SavaranArtDef.sql</File>
-    <File md5="7DD13575C8A21113D41A547049922DE4" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
-    <File md5="7DD13575C8A21113D41A547049922DE4" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
-    <File md5="60B8C0E3ED5C709C5313E8CAFA864F97" import="0">Core/GameInfo/Afsharid_CIV5IconTextureAtlases.xml</File>
+    <File md5="B132610FE89A27517C9F4A36CC3920B8" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
+    <File md5="A8771C6F4678D654A44D9F1B230E6552" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
+    <File md5="13DBC6C499B09CFDD083D63E4E2CCDF9" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
     <File md5="F1A936D81BA224579522E513334C9AB2" import="0">Core/GameInfo/DJSHAfsharid_Music.xml</File>
-    <File md5="44C6F060D94A05180601080C7A263E21" import="0">Core/Leaders/Afsharid_Leader.sql</File>
-    <File md5="306DCDFF3E47B191B13175DF544D888B" import="0">Core/Text/MC_Afsharids_Text.xml</File>
-    <File md5="78C66B52ED0D270E34618C19A3FD3DE6" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
-    <File md5="7D5DD17E315F4B03699C806F15A61F95" import="0">Core/Units/MC_Afsharids_Units.sql</File>
-    <File md5="53BC0C44BE53F3EA31527A9B125A2B68" import="0">Lua/Afsharid Functions.lua</File>
+    <File md5="BC49DAC983CEA13AF4BB518860E41C85" import="0">Core/Leaders/Afsharid_Leader.sql</File>
+    <File md5="32D98CA7C31712AB3569FFA1A3049824" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
+    <File md5="988B4989A81C9946A828604008CE8097" import="0">Core/Resources/Afsharid_Resources.sql</File>
+    <File md5="456AC630DD60482DA5DA3783959726A0" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
+    <File md5="587CC5B5A16DBBE6A76E5AB1447BBDCA" import="0">Core/Units/MC_Afsharids_Units.sql</File>
+    <File md5="97B32EBBF357A514096392BE38526544" import="0">Lua/Afsharid Functions.lua</File>
     <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
   </Files>
   <Actions>
     <OnModActivated>
-      <UpdateDatabase>Core/Art/Afsharid_Scene.xml</UpdateDatabase>
       <UpdateDatabase>Core/Art/MC_JazayerchiArtDef.sql</UpdateDatabase>
       <UpdateDatabase>Core/Art/MC_SavaranArtDef.sql</UpdateDatabase>
-      <UpdateDatabase>Core/Buildings/Afsharid_Buildings.sql</UpdateDatabase>
-      <UpdateDatabase>Core/Civilizations/Afsharid_Civilizations.sql</UpdateDatabase>
       <UpdateDatabase>Core/GameInfo/Afsharid_IconTextureAtlases.sql</UpdateDatabase>
       <UpdateDatabase>Core/GameInfo/DJSHAfsharid_Music.xml</UpdateDatabase>
       <UpdateDatabase>Core/Leaders/Afsharid_Leader.sql</UpdateDatabase>
       <UpdateDatabase>Core/Text/DJSHAfsharid_GameText.xml</UpdateDatabase>
+      <UpdateDatabase>Core/Resources/Afsharid_Resources.sql</UpdateDatabase>
       <UpdateDatabase>Core/Units/MC_Afsharids_UnitPromotions.sql</UpdateDatabase>
       <UpdateDatabase>Core/Units/MC_Afsharids_Units.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Buildings/Afsharid_Buildings.sql</UpdateDatabase>
+      <UpdateDatabase>Core/Civilizations/Afsharid_Civilization.sql</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>

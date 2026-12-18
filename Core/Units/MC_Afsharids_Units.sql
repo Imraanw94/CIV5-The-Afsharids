@@ -1,97 +1,77 @@
---==========================================================================================================================
--- Units
---==========================================================================================================================
+-- The temporary full-row copies keep all fields added by the active Vox Populi schema in sync.
+DROP TABLE IF EXISTS Afsharid_TercioTemplate;
+CREATE TEMP TABLE Afsharid_TercioTemplate AS
+SELECT * FROM Units WHERE Type = 'UNIT_TERCIO';
+UPDATE Afsharid_TercioTemplate
+SET Type = 'UNIT_DJSH_JAZAYERCHI',
+    Class = 'UNITCLASS_TERCIO',
+    Combat = Combat + 2,
+    Description = 'TXT_KEY_UNIT_DJSH_JAZAYERCHI',
+    Help = 'TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI',
+    Strategy = 'TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY',
+    Civilopedia = 'TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT',
+    UnitArtInfo = 'ART_DEF_UNIT_DJSH_JAZAYERCHI',
+    UnitFlagAtlas = 'MC_AFSHARID_JAZAYERCHI_FLAG',
+    UnitFlagIconOffset = 0,
+    IconAtlas = 'MC_AFSHARIDS_ATLAS',
+    PortraitIndex = 5;
+INSERT INTO Units SELECT * FROM Afsharid_TercioTemplate;
+DROP TABLE Afsharid_TercioTemplate;
 
-INSERT INTO Units
-(Type, Class, CombatClass, Cost, PrereqTech, Combat, RangedCombat, Range, FaithCost, RequiresFaithPurchaseEnabled,
- Moves, PurchaseOnly, PurchaseCooldown, GlobalFaithPurchaseCooldown, MoveAfterPurchase, CivilianAttackPriority, Special,
- Domain, DefaultUnitAI, Description, Help, Strategy, Civilopedia, ShowInPedia, Pillage, OneShotTourism,
- OneShotTourismPercentOthers, AdvancedStartCost, WorkRate, MilitarySupport, MilitaryProduction, IgnoreBuildingDefense,
- Mechanized, CombatLimit, GoldenAgeTurns, XPValueAttack, XPValueDefense, Conscription, MoveRate, UnitArtInfo,
- UnitFlagAtlas, UnitFlagIconOffset, IconAtlas, PortraitIndex)
-SELECT 'UNIT_DJSH_JAZAYERCHI', Class, 'UNITCOMBAT_MELEE', Cost, PrereqTech, Combat+2, RangedCombat, Range, FaithCost, RequiresFaithPurchaseEnabled,
-       Moves, PurchaseOnly, PurchaseCooldown, GlobalFaithPurchaseCooldown, MoveAfterPurchase, CivilianAttackPriority, Special, 'DOMAIN_LAND', DefaultUnitAI,
-       'TXT_KEY_UNIT_DJSH_JAZAYERCHI', 'TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI', 'TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY',
-       'TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT', ShowInPedia, Pillage, OneShotTourism, OneShotTourismPercentOthers, AdvancedStartCost, WorkRate,
-       MilitarySupport, MilitaryProduction, IgnoreBuildingDefense, Mechanized, CombatLimit, GoldenAgeTurns, XPValueAttack, XPValueDefense, Conscription, MoveRate,
-       'ART_DEF_UNIT_DJSH_JAZAYERCHI', 'MC_AFSHARID_JAZAYERCHI_FLAG', 0, 'MC_AFSHARIDS_ATLAS', 5
-FROM Units
-WHERE (Type = 'UNIT_TERCIO');
+DROP TABLE IF EXISTS Afsharid_LancerTemplate;
+CREATE TEMP TABLE Afsharid_LancerTemplate AS
+SELECT * FROM Units WHERE Type = 'UNIT_LANCER';
+UPDATE Afsharid_LancerTemplate
+SET Type = 'UNIT_MC_AFSHARID_SAVARAN',
+    Class = 'UNITCLASS_LANCER',
+    Cost = Cost + 15,
+    Combat = Combat + 2,
+    Description = 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN',
+    Civilopedia = 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_PEDIA',
+    Help = 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP',
+    Strategy = 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY',
+    UnitArtInfo = 'ART_DEF_UNIT_MC_AFSHARID_SAVARAN',
+    UnitFlagIconOffset = 0,
+    UnitFlagAtlas = 'MC_AFSHARID_SAVARAN_FLAG',
+    PortraitIndex = 3,
+    IconAtlas = 'MC_AFSHARIDS_ATLAS';
+INSERT INTO Units SELECT * FROM Afsharid_LancerTemplate;
+DROP TABLE Afsharid_LancerTemplate;
 
-INSERT INTO Units
-(Type, Class, Cost, Range, PrereqTech, Combat, RangedCombat, Moves, FaithCost, RequiresFaithPurchaseEnabled,
- PurchaseOnly, PurchaseCooldown, GlobalFaithPurchaseCooldown, MoveAfterPurchase, CivilianAttackPriority, Special,
- CombatClass, MilitarySupport, MilitaryProduction, Domain, Pillage, IgnoreBuildingDefense, Mechanized, CombatLimit, GoldenAgeTurns,
- XPValueAttack, XPValueDefense, Conscription, MoveRate, DefaultUnitAI, Description, Civilopedia, ShowInPedia, Pillage, OneShotTourism, Help,
- OneShotTourismPercentOthers, WorkRate, Strategy, AdvancedStartCost, UnitArtInfo, UnitFlagIconOffset, UnitFlagAtlas, PortraitIndex, IconAtlas)
-SELECT 'UNIT_MC_AFSHARID_SAVARAN', Class, Cost+15, Range, PrereqTech, Combat+2, RangedCombat, Moves, FaithCost, RequiresFaithPurchaseEnabled,
-       PurchaseOnly, PurchaseCooldown, GlobalFaithPurchaseCooldown, MoveAfterPurchase, CivilianAttackPriority, Special, CombatClass, MilitarySupport, MilitaryProduction,
-       'DOMAIN_LAND', Pillage, IgnoreBuildingDefense, Mechanized, CombatLimit, GoldenAgeTurns, XPValueAttack, XPValueDefense, Conscription, MoveRate, DefaultUnitAI,
-       'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN', 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_PEDIA', ShowInPedia,  Pillage, OneShotTourism,
-       'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP', OneShotTourismPercentOthers, WorkRate, 'TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY', AdvancedStartCost,
-       'ART_DEF_UNIT_MC_AFSHARID_SAVARAN', 0, 'MC_AFSHARID_SAVARAN_FLAG', 3, 'MC_AFSHARIDS_ATLAS'
-FROM Units
-WHERE (Type = 'UNIT_LANCER');
+INSERT INTO Unit_AITypes (UnitType, UnitAIType)
+SELECT 'UNIT_DJSH_JAZAYERCHI', UnitAIType
+FROM Unit_AITypes WHERE UnitType = 'UNIT_TERCIO';
 
---==========================================================================================================================
--- Unit_AITypes
---==========================================================================================================================
-INSERT INTO Unit_AITypes
-			(UnitType, 							UnitAIType)
-SELECT		'UNIT_DJSH_JAZAYERCHI', 	UnitAIType
-FROM Unit_AITypes WHERE (UnitType = 'UNIT_TERCIO');
+INSERT INTO Unit_AITypes (UnitType, UnitAIType)
+SELECT 'UNIT_MC_AFSHARID_SAVARAN', UnitAIType
+FROM Unit_AITypes WHERE UnitType = 'UNIT_LANCER';
 
-INSERT INTO Unit_AITypes
-			(UnitType, 						UnitAIType)
-SELECT		'UNIT_MC_AFSHARID_SAVARAN', UnitAIType
-FROM Unit_AITypes WHERE (UnitType = 'UNIT_LANCER');
+INSERT INTO Unit_ClassUpgrades (UnitType, UnitClassType)
+SELECT 'UNIT_DJSH_JAZAYERCHI', UnitClassType
+FROM Unit_ClassUpgrades WHERE UnitType = 'UNIT_TERCIO';
 
---==========================================================================================================================
--- Unit_ClassUpgrades
---==========================================================================================================================
-INSERT INTO Unit_ClassUpgrades
-			(UnitType, 							UnitClassType)
-SELECT		'UNIT_DJSH_JAZAYERCHI', 	UnitClassType
-FROM Unit_ClassUpgrades WHERE (UnitType = 'UNIT_TERCIO');
+INSERT INTO Unit_ClassUpgrades (UnitType, UnitClassType)
+SELECT 'UNIT_MC_AFSHARID_SAVARAN', UnitClassType
+FROM Unit_ClassUpgrades WHERE UnitType = 'UNIT_LANCER';
 
-INSERT INTO Unit_ClassUpgrades
-			(UnitType, 						UnitClassType)
-SELECT		'UNIT_MC_AFSHARID_SAVARAN', 	UnitClassType
-FROM Unit_ClassUpgrades WHERE (UnitType = 'UNIT_LANCER');
---==========================================================================================================================
--- Unit_Flavors
---==========================================================================================================================
-INSERT INTO Unit_Flavors
-			(UnitType,							FlavorType, Flavor)
-SELECT		'UNIT_DJSH_JAZAYERCHI', 	FlavorType, Flavor
-FROM Unit_Flavors WHERE (UnitType = 'UNIT_TERCIO');
+INSERT INTO Unit_Flavors (UnitType, FlavorType, Flavor)
+SELECT 'UNIT_DJSH_JAZAYERCHI', FlavorType, Flavor
+FROM Unit_Flavors WHERE UnitType = 'UNIT_TERCIO';
 
-INSERT INTO Unit_Flavors
-			(UnitType,						FlavorType, Flavor)
-SELECT		'UNIT_MC_AFSHARID_SAVARAN', 	FlavorType, Flavor
-FROM Unit_Flavors WHERE (UnitType = 'UNIT_LANCER');
+INSERT INTO Unit_Flavors (UnitType, FlavorType, Flavor)
+SELECT 'UNIT_MC_AFSHARID_SAVARAN', FlavorType, Flavor
+FROM Unit_Flavors WHERE UnitType = 'UNIT_LANCER';
 
---==========================================================================================================================
--- Unit_FreePromotions
---==========================================================================================================================
-INSERT INTO Unit_FreePromotions
-    (UnitType, PromotionType)
+INSERT INTO Unit_FreePromotions (UnitType, PromotionType)
 VALUES ('UNIT_MC_AFSHARID_SAVARAN', 'PROMOTION_NO_DEFENSIVE_BONUSES'),
        ('UNIT_MC_AFSHARID_SAVARAN', 'PROMOTION_CAN_MOVE_AFTER_ATTACKING'),
        ('UNIT_MC_AFSHARID_SAVARAN', 'PROMOTION_SMALL_CITY_PENALTY'),
        ('UNIT_MC_AFSHARID_SAVARAN', 'PROMOTION_MC_AFSHARID_FLANKING');
 
---==========================================================================================================================
--- UnitGameplay2DScripts
---==========================================================================================================================
-INSERT INTO UnitGameplay2DScripts
-(UnitType, 										SelectionSound, FirstSelectionSound)
-SELECT		'UNIT_DJSH_JAZAYERCHI', 	SelectionSound, FirstSelectionSound
-FROM UnitGameplay2DScripts WHERE (UnitType = 'UNIT_TERCIO');
+INSERT INTO UnitGameplay2DScripts (UnitType, SelectionSound, FirstSelectionSound)
+SELECT 'UNIT_DJSH_JAZAYERCHI', SelectionSound, FirstSelectionSound
+FROM UnitGameplay2DScripts WHERE UnitType = 'UNIT_TERCIO';
 
-INSERT INTO UnitGameplay2DScripts
-(UnitType, 									SelectionSound, FirstSelectionSound)
-SELECT		'UNIT_MC_AFSHARID_SAVARAN', 	SelectionSound, FirstSelectionSound
-FROM UnitGameplay2DScripts WHERE (UnitType = 'UNIT_LANCER');
---==========================================================================================================================
---==========================================================================================================================
+INSERT INTO UnitGameplay2DScripts (UnitType, SelectionSound, FirstSelectionSound)
+SELECT 'UNIT_MC_AFSHARID_SAVARAN', SelectionSound, FirstSelectionSound
+FROM UnitGameplay2DScripts WHERE UnitType = 'UNIT_LANCER';

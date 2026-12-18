@@ -287,6 +287,36 @@
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_DUMMY">
 			<Text>Afsharid Luxuries Trait</Text>
 		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE">
+			<Text>Karkhane</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_HELP">
+			<Text>Workshop replacement. Provides 1 copy of the Carpets luxury resource.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_PEDIA">
+			<Text>The Karkhane was a royal workshop and manufactory, producing luxury goods for the Afsharid court.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE">
+			<Text>Grand Temple of Nader</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_HELP">
+			<Text>When this civilization conquers a city after building this National Wonder, gain Gold and Culture equal to 100 + 25 per population and 50 + 15 per population, respectively.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_PEDIA">
+			<Text>The Grand Temple commemorates Nader Shah's victories. Its conquest spoils strengthen the treasury and the cultural life of the Afsharid realm.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_RESOURCE_DJSH_CARPETS">
+			<Text>Carpets</Text>
+		</Row>
+		<Row Tag="TXT_KEY_RESOURCE_DJSH_CARPETS_HELP">
+			<Text>A luxury resource represented with the Silk icon.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_RESOURCE_DJSH_CARPETS_TEXT">
+			<Text>Persian carpets are renowned for their intricate designs and exceptional craftsmanship. Carpets were prized luxury goods across the Afsharid realm and beyond.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DJSH_AFSHARID_GRAND_TEMPLE_CAPTURE_ALERT">
+			<Text>The Grand Temple's conquest rites grant +{1_Num} [ICON_GOLD] Gold and +{2_Num} [ICON_CULTURE] Culture.</Text>
+		</Row>
 
         <!--=============================================================-->
         <!-- Unique Unit 1 - - - - - - - - - - - - - - - - - - - - - - - -->
@@ -295,16 +325,16 @@
             <Text>Jazayerchi</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
-            <Text>Replaces the Musketman. When starting a turn next to a mounted unit, both units receive +1 [ICON_MOVES] Movement and +10% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
-            <Text>The Jazayerchi is a mid-game infantry unit unique to the Afsharids. It is slightly stronger, but also more expensive, than the Musketman which it replaces. In addition to this, the Jazayerchi and any mounted unit which it starts a turn adjacent to will begin the turn with +1 [ICON_MOVES] Move and +10% [ICON_STRENGTH] Combat Strength. Train early and use the Jazayerchi alongside your mounted units for devastating impact.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a mounted unit.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_HELP_EE">
-            <Text>Replaces the Line Infantry. When starting a turn next to a mounted unit, both units receive +1 [ICON_MOVES] Movement and +10% [ICON_STRENGTH] Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_STRATEGY_EE">
-            <Text>The Jazayerchi is a mid-game infantry unit unique to the Afsharids. It is slightly stronger, but also more expensive, than the Line Infantry which it replaces. In addition to this, the Jazayerchi and any mounted unit which it starts a turn adjacent to will begin the turn with +1 [ICON_MOVES] Move and +10% [ICON_STRENGTH] Combat Strength. Train early and use the Jazayerchi alongside your mounted units for devastating impact.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a mounted unit.</Text>
         </Row>
         <Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
             <Text>The Jazayerchi were a group of elite infantry musketeers of Nader Shah’s army. They wielded the Jazayer, a flintlock musket. It was of a much heavier calibre than their European counterparts and consequently had a greater range as well as improved accuracy. It was loaded using a horn rather than a paper cartridge, meaning it took longer to reload than its European equivalents. Units engaged in training several hours every day, with a clear emphasis given to drilling of the soldiers. Nader shaped the corps personally, taking individual command of them in battle. Although the Jazayerchi were an infantry corps they usually campaigned on mounts and occasionally fought as mounted troops also. They were used to achieve the hardest and most crucial tactical tasks due to their high quality as elite fighting troops, proving their worth in many battles including Mihmandust, Murche-Khort, Kirkuk, Yeghevard, Karnal and Kars.</Text>
@@ -317,16 +347,16 @@
             <Text>Savaran e Saltanati</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP">
-            <Text>Knight replacement unique to the Afsharids. +20% [ICON_STRENGTH] Combat Strength when flanking, and a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains +20% [ICON_STRENGTH] Combat Strength when flanking, and suffers a smaller penalty when attacking cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY">
-            <Text>The Savaran e Saltanati is a devastating mounted unit unique to the Afsharids. In addition to having a smaller penalty against cities than the Knight, which it replaces, the Savaran e Saltanati is also much stronger when flanking - making the unit extremely versatile for whatever you need.</Text>
+            <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP_EE">
-            <Text>Cuirassier replacement unique to the Afsharids. +20% [ICON_STRENGTH] Combat Strength when flanking, and a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains +20% [ICON_STRENGTH] Combat Strength when flanking, and suffers a smaller penalty when attacking cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY_EE">
-            <Text>The Savaran e Saltanati is a devastating mounted unit unique to the Afsharids. In addition to having a smaller penalty against cities than the Cuirassier, which it replaces, the Savaran e Saltanati is also much stronger when flanking - making the unit extremely versatile for whatever you need.</Text>
+            <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_PEDIA">
             <Text>Savaran e Saltanati, translated as Royal Cavalry, were the most prestigious cavalry units belonging to the State and the Shah’s personal guard. The Afsharid, Jalayerid, Qajarid clans were used as the main pools of recruitment as well as the Shahsevan of Azerbaijan, and Iranian tribes of Western Iran. Elements within the Savaran-e Sepah-e Khorasan, which served as the shock cavalry of the Afsharid’s, were occasionally promoted by Nader Shah to the Savaran e Saltanati.</Text>
@@ -337,7 +367,7 @@
             <Text>Mixed arms</Text>
         </Row>
         <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS_HELP">
-            <Text>+1 [ICON_MOVES] Movement and 10% [ICON_STRENGTH] Combat Strength.</Text>
+            <Text>+1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength while active.</Text>
         </Row>
         <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING">
             <Text>Flanking (20)</Text>

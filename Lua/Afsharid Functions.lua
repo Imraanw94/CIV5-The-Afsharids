@@ -32,7 +32,8 @@ local isDJSHAfsharidCivActive = JFD_IsCivilisationActive(civilisationAfsharidID)
 --------------------------------------------------------------
 local unitJazayerchihaID = GameInfoTypes.UNIT_DJSH_JAZAYERCHI
 local unitcombatMountedID = GameInfoTypes.UNITCOMBAT_MOUNTED
-local promotionJazayerchihaBonusID = GameInfoTypes.PROMOTION_MC_JAZAYERCHIHA_BONUS
+local promotionJazayerchihaBonusID = GameInfoTypes.PROMOTION_MC_JAZAYERCHI_BONUS
+local buildingGrandTempleID = GameInfoTypes.BUILDING_DJSH_AFSHARID_GRAND_TEMPLE
 --------------------------------------------------------------
 -- Afsharid Production from Kills (mostly from JFD's Iceland)
 --------------------------------------------------------------
@@ -158,4 +159,28 @@ end
 
 if isDJSHAfsharidCivActive then
 	GameEvents.CityCaptureComplete.Add(DJSH_AfsharidRandomLuxury)
+end
+
+function DJSH_AfsharidGrandTempleCapture(iOldOwner, bIsCapital, iPlotX, iPlotY, iNewOwner, iOldPop, bConquest)
+	if not bConquest or not iNewOwner then return end
+
+	local player = Players[iNewOwner]
+	if not player or not player:IsAlive() then return end
+	if player:GetCivilizationType() ~= civilisationAfsharidID then return end
+	if not buildingGrandTempleID or player:CountNumBuildings(buildingGrandTempleID) < 1 then return end
+
+	local population = math.max(iOldPop or 1, 1)
+	local gold = 100 + 25 * population
+	local culture = 50 + 15 * population
+	player:ChangeGold(gold)
+	player:ChangeJONSCulture(culture)
+
+	if player:IsHuman() then
+		Events.GameplayAlertMessage(Locale.ConvertTextKey(
+			'TXT_KEY_DJSH_AFSHARID_GRAND_TEMPLE_CAPTURE_ALERT', gold, culture))
+	end
+end
+
+if isDJSHAfsharidCivActive then
+	GameEvents.CityCaptureComplete.Add(DJSH_AfsharidGrandTempleCapture)
 end

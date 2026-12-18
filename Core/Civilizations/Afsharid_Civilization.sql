@@ -45,8 +45,13 @@ VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_SETTLER', 1, 'UNITAI_SETTLE');
 --==========================================================================================================================		
 INSERT INTO Civilization_UnitClassOverrides
     (CivilizationType, UnitClassType, UnitType)
-VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNIT_TERCIO', 'UNIT_DJSH_JAZAYERCHI'),
-       ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_LANCER', 'UNIT_MC_AFSHARID_SAVARAN');--TODO Change here
+VALUES ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_TERCIO', 'UNIT_DJSH_JAZAYERCHI'),
+       ('CIVILIZATION_DJSH_AFSHARID', 'UNITCLASS_LANCER', 'UNIT_MC_AFSHARID_SAVARAN');
+
+INSERT INTO Civilization_BuildingClassOverrides
+    (CivilizationType, BuildingClassType, BuildingType)
+VALUES ('CIVILIZATION_DJSH_AFSHARID', 'BUILDINGCLASS_WORKSHOP', 'BUILDING_DJSH_AFSHARID_KARKHANE'),
+       ('CIVILIZATION_DJSH_AFSHARID', 'BUILDINGCLASS_GRAND_TEMPLE', 'BUILDING_DJSH_AFSHARID_GRAND_TEMPLE');
 
 --==========================================================================================================================	
 -- Civilization_Religions
@@ -61,7 +66,7 @@ WHERE (CivilizationType = 'CIVILIZATION_OTTOMAN');
 -- Civilization_Religions
 --==========================================================================================================================
 INSERT INTO Civilization_Start_Region_Priority
-    (CivilizationType, RegionType,)
+    (CivilizationType, RegionType)
 VALUES ('CIVILIZATION_DJSH_AFSHARID', 'REGION_DESERT');
 
 --==========================================================================================================================	
