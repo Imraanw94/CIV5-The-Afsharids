@@ -291,10 +291,13 @@
 			<Text>Karkhane</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_HELP">
-			<Text>Workshop replacement. Provides 1 copy of the Carpets luxury resource.</Text>
+			<Text>Workshop replacement. Provides 1 copy of [ICON_RES_DJSH_CARPETS] Carpets.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_PEDIA">
-			<Text>The Karkhane was a royal workshop and manufactory, producing luxury goods for the Afsharid court.</Text>
+			<Text>The Karkhane is an Afsharid royal manufactory. It strengthens city production and supplies a copy of the Carpets luxury resource.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_STRATEGY">
+			<Text>The Karkhane improves production and provides Carpets as a luxury resource.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE">
 			<Text>Grand Temple of Nader</Text>
@@ -309,10 +312,10 @@
 			<Text>Carpets</Text>
 		</Row>
 		<Row Tag="TXT_KEY_RESOURCE_DJSH_CARPETS_HELP">
-			<Text>A luxury resource represented with the Silk icon.</Text>
+			<Text>A luxury resource produced by the Karkhane.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_RESOURCE_DJSH_CARPETS_TEXT">
-			<Text>Persian carpets are renowned for their intricate designs and exceptional craftsmanship. Carpets were prized luxury goods across the Afsharid realm and beyond.</Text>
+			<Text>Carpets are finely crafted floor coverings valued for their artistry and skilled manufacture. In Persia, carpet-making supported specialized workshops and a long-standing trade in luxury goods.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_DJSH_AFSHARID_GRAND_TEMPLE_CAPTURE_ALERT">
 			<Text>The Grand Temple's conquest rites grant +{1_Num} [ICON_GOLD] Gold and +{2_Num} [ICON_CULTURE] Culture.</Text>

@@ -11,7 +11,8 @@ UU: Savaran e Saltanati. Replaces the Lancer. Gains +2 [ICON_STRENGTH] Combat St
 UB: Karkhane. Replaces the Workshop and provides 1 copy of the Carpets luxury resource.[NEWLINE][NEWLINE]
 UNW: Grand Temple of Nader. Grants Gold and Culture whenever the Afsharids conquer a city after building it.[NEWLINE][NEWLINE]
 Credits:[NEWLINE]
-regalmanemperor: map image</Description>
+regalmanemperor: map image[NEWLINE]
+Light in the East - The Safavid Empire, by regalman: shared icon atlas; Sukritact: Karkhane icon assistance; Barathor: Carpets icon; Janboruta and Tomatekh: other Safavid atlas icons</Description>
     <Authors>DJSHenninger</Authors>
     <SpecialThanks>Civitar, regalmanemperor</SpecialThanks>
     <HideSetupGame>0</HideSetupGame>
@@ -27,8 +28,8 @@ regalmanemperor: map image</Description>
     <ReloadUnitSystem>1</ReloadUnitSystem>
   </Properties>
   <Dependencies>
-    <Mod id="d1b6328c-ff44-4b0d-aad7-c657f83610cd" minversion="152" maxversion="999" title="(1) Community Patch" />
-    <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="17" maxversion="999" title="(2) Vox Populi" />
+    <Mod id="d1b6328c-ff44-4b0d-aad7-c657f83610cd" minversion="145" maxversion="999" title="(1) Community Patch" />
+    <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="10" maxversion="999" title="(2) Vox Populi" />
   </Dependencies>
   <References>
     <Mod id="8411a7a8-dad3-4622-a18e-fcc18324c799" minversion="0" maxversion="999" title="(2) Vox Populi" />
@@ -48,6 +49,16 @@ regalmanemperor: map image</Description>
   </References>
   <Blocks />
   <Files>
+    <File md5="6E04C87FF8F27FA98940A1A10DA3895E" import="1">Art/Atlases/DJSHAfsharid_CarpetsFont.dds</File>
+    <File md5="13139C7CCF6E4475ADA1392F3D1AB847" import="1">Art/Atlases/DJSHAfsharid_CarpetsFont.ggxml</File>
+    <File md5="E8E4D4CB99209DEEDB01F5291184D5E6" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas24.dds</File>
+    <File md5="61AC5D1DECB0FC0FD30BFF5268CEBC32" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas32.dds</File>
+    <File md5="644348CAF2ADBEAE232D6A01D30E40B6" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas45.dds</File>
+    <File md5="07D273EE461D2AC59344E141D76F04F3" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas48.dds</File>
+    <File md5="1DD6F4563D30D48472C51958C615BEDB" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas64.dds</File>
+    <File md5="B27DACA68B12650C254ECA21D20F1DFC" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas80.dds</File>
+    <File md5="128ED1CA105FE94C9134E378AF4767E0" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas128.dds</File>
+    <File md5="A53E08D34E50271C046B7D10C0B6409D" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas256.dds</File>
     <File md5="E8DA4C9F8BBDBBA4FD017009D6CFAEC2" import="1">Art/Atlases/MC_Afsharids_32.dds</File>
     <File md5="0EC8B69608149298F0093F4B81CB482F" import="1">Art/Atlases/MC_Afsharids_45.dds</File>
     <File md5="DFA698883E78A8555162C742C6C138A2" import="1">Art/Atlases/MC_Afsharids_48.dds</File>
@@ -81,15 +92,15 @@ regalmanemperor: map image</Description>
     <File md5="B053B4A8D78AC8A21EEADC89D832AC24" import="1">Core/Art/Afsharid_Scene.xml</File>
     <File md5="08016177C7442AF766FC6F7E48F7686B" import="0">Core/Art/MC_JazayerchiArtDef.sql</File>
     <File md5="2ABA266DF894B7114D7FE480B375FD07" import="0">Core/Art/MC_SavaranArtDef.sql</File>
-    <File md5="B132610FE89A27517C9F4A36CC3920B8" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
+    <File md5="86599348948325F336390D3395A08415" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
     <File md5="A8771C6F4678D654A44D9F1B230E6552" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
-    <File md5="13DBC6C499B09CFDD083D63E4E2CCDF9" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
+    <File md5="39A4DFE3BD42429A476C688B65A8EBCC" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
     <File md5="F1A936D81BA224579522E513334C9AB2" import="0">Core/GameInfo/DJSHAfsharid_Music.xml</File>
     <File md5="BC49DAC983CEA13AF4BB518860E41C85" import="0">Core/Leaders/Afsharid_Leader.sql</File>
-    <File md5="32D98CA7C31712AB3569FFA1A3049824" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
-    <File md5="988B4989A81C9946A828604008CE8097" import="0">Core/Resources/Afsharid_Resources.sql</File>
+    <File md5="46E70032BFF9818737766C32C13AB45C" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
+    <File md5="CEC086ED35C7275DDD6A93FCDF666228" import="0">Core/Resources/Afsharid_Resources.sql</File>
     <File md5="456AC630DD60482DA5DA3783959726A0" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
-    <File md5="587CC5B5A16DBBE6A76E5AB1447BBDCA" import="0">Core/Units/MC_Afsharids_Units.sql</File>
+    <File md5="ACE860A453CD3DE139C590C00F441F64" import="0">Core/Units/MC_Afsharids_Units.sql</File>
     <File md5="97B32EBBF357A514096392BE38526544" import="0">Lua/Afsharid Functions.lua</File>
     <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
