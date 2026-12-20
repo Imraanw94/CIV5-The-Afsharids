@@ -171,7 +171,7 @@
 			<Text>The last great Asian military conqueror</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID">
-			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. 33% chance that a random precious luxury, including the unique [ICON_RES_SAFFRON] Saffron luxury, will be gained when capturing a City.</Text>
+			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of [ICON_RES_DJSH_SAFFRON] Saffron or a precious luxury available in the world, with an equal chance of each. Precious luxuries held by the defeated civilization are preferred; if none exist in the world, gain Saffron.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID_SHORT">
 			<Text>Sack of Delhi</Text>
@@ -316,6 +316,18 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_RESOURCE_DJSH_CARPETS_TEXT">
 			<Text>Carpets are finely crafted floor coverings valued for their artistry and skilled manufacture. In Persia, carpet-making supported specialized workshops and a long-standing trade in luxury goods.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_RESOURCE_DJSH_SAFFRON">
+			<Text>Saffron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_RESOURCE_DJSH_SAFFRON_HELP">
+			<Text>A luxury resource acquired through conquest.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_RESOURCE_DJSH_SAFFRON_TEXT">
+			<Text>Saffron is a valuable spice made from the dried stigmas of the saffron crocus. Its cultivation and trade have a long history in Persia.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_DJSH_AFSHARID_LUXURY_CAPTURE_ALERT">
+			<Text>Sack of Delhi gained 1 {1_Icon} {2_Resource}.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_DJSH_AFSHARID_GRAND_TEMPLE_CAPTURE_ALERT">
 			<Text>The Grand Temple's conquest rites grant +{1_Num} [ICON_GOLD] Gold and +{2_Num} [ICON_CULTURE] Culture.</Text>
