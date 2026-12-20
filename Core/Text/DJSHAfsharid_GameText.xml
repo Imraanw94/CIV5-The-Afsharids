@@ -328,16 +328,16 @@
             <Text>Jazayerchi</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
-            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a friendly or allied mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
-            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a mounted unit.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a friendly or allied mounted unit.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_HELP_EE">
-            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a friendly or allied mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_STRATEGY_EE">
-            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a mounted unit.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a friendly or allied mounted unit.</Text>
         </Row>
         <Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
             <Text>The Jazayerchi were a group of elite infantry musketeers of Nader Shah’s army. They wielded the Jazayer, a flintlock musket. It was of a much heavier calibre than their European counterparts and consequently had a greater range as well as improved accuracy. It was loaded using a horn rather than a paper cartridge, meaning it took longer to reload than its European equivalents. Units engaged in training several hours every day, with a clear emphasis given to drilling of the soldiers. Nader shaped the corps personally, taking individual command of them in battle. Although the Jazayerchi were an infantry corps they usually campaigned on mounts and occasionally fought as mounted troops also. They were used to achieve the hardest and most crucial tactical tasks due to their high quality as elite fighting troops, proving their worth in many battles including Mihmandust, Murche-Khort, Kirkuk, Yeghevard, Karnal and Kars.</Text>
@@ -350,13 +350,13 @@
             <Text>Savaran e Saltanati</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP">
-            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains +20% [ICON_STRENGTH] Combat Strength when flanking, and suffers a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains a +20% flanking bonus, and suffers a smaller penalty when attacking cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY">
             <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP_EE">
-            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains +20% [ICON_STRENGTH] Combat Strength when flanking, and suffers a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains a +20% flanking bonus, and suffers a smaller penalty when attacking cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY_EE">
             <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
@@ -376,7 +376,7 @@
             <Text>Flanking (20)</Text>
         </Row>
         <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING_HELP">
-            <Text>+20% [ICON_STRENGTH] Combat Strength while flanking.</Text>
+            <Text>+20% flanking bonus.</Text>
         </Row>
 	</Language_en_US>
 </GameData>

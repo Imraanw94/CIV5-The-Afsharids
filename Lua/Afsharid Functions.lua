@@ -65,17 +65,32 @@ end
 --------------------------------------------------------------
 function DJ_Afsharids_OnPlayerDoTurn(playerID)
 	local player = Players[playerID]
-	local playerTeam = Teams[player:GetTeam()]
-	if not player:IsAlive() then return end
+	if not player or not player:IsAlive() then return end
 	if player:IsBarbarian() or player:IsMinorCiv() then return end
+	local playerTeamID = player:GetTeam()
+	local playerTeam = Teams[playerTeamID]
 	for unit in player:Units() do
 		if unit:GetUnitType() == unitJazayerchihaID then
-			local hasPromotion
+			local hasPromotion = false
 			local unitPlot = unit:GetPlot()
-			for loopUnit in C15_AdjacentUnitIterator(unitPlot, false) do
-				if loopUnit and loopUnit:GetUnitCombatType() == unitcombatMountedID then
-					hasPromotion = true
-					break
+			for loopUnit in C15_NearbyUnitIterator(unitPlot, false) do
+				local unitInfo = GameInfo.Units[loopUnit:GetUnitType()]
+				if loopUnit:GetUnitCombatType() == unitcombatMountedID or
+					(unitInfo and (unitInfo.IsMounted == true or unitInfo.IsMounted == 1)) then
+					local otherID = loopUnit:GetOwner()
+					local other = Players[otherID]
+					if other and other:IsAlive() then
+						local otherTeamID = other:GetTeam()
+						if not playerTeam:IsAtWar(otherTeamID) and
+							(otherTeamID == playerTeamID or
+							 (other:IsMinorCiv() and other:IsFriends(playerID)) or
+							 (not other:IsMinorCiv() and not other:IsBarbarian() and
+							  (player:IsDoF(otherID) or playerTeam:IsDefensivePact(otherTeamID) or
+							   playerTeam:IsVassal(otherTeamID) or Teams[otherTeamID]:IsVassal(playerTeamID)))) then
+							hasPromotion = true
+							break
+						end
+					end
 				end
 			end
 			unit:SetHasPromotion(promotionJazayerchihaBonusID, hasPromotion)
