@@ -18,6 +18,7 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_DJSH_AFSHARID_TEXT_1">
 			<Text>
+				Precious luxuries: [ICON_RES_GOLD] Gold, [ICON_RES_SILVER] Silver, [ICON_RES_GEMS] Gems, [ICON_RES_COPPER] Copper, [ICON_RES_PEARLS] Pearls, [ICON_RES_JEWELRY] Jewelry, [ICON_RES_IVORY] Ivory, [ICON_RES_MARBLE] Marble, [ICON_RES_PORCELAIN] Porcelain, and [ICON_RES_SILK] Silk.[NEWLINE][NEWLINE]
 				The dynasty was founded in 1736 by the brilliant military commander Nader Shah, who deposed the last member of the Safavid dynasty and proclaimed himself King of Iran. During Nader's reign, Iran reached its greatest extent since the Sassanid Empire, and at its height it controlled modern day Iran, Armenia, Georgia, Azerbaijan, most of the North Caucasus, Afghanistan, Bahrain, most of Iraq and Kuwait, Turkmenistan, and Pakistan, and parts of Turkey, North India, and Oman. After his death, most of his empire was divided between the Zands and the Durranis, and Afsharid rule was confined to a small local state in Khorasan. Finally, the Afsharid dynasty was overthrown by Mohammad Khan Qajar in 1796, who would establish a new native Persian empire and restore Persian suzerainty over many of the afore mentioned regions.[NEWLINE][NEWLINE]The dynasty was named after the Turkic Afshar tribe to which Nader belonged. The Afshars had migrated from Turkestan to Azerbaijan in the 13th century. In the early 17th century, Shah Abbas the Great moved many Afshars from Azerbaijan to Khorasan to defend the north-eastern borders of his state against the Uzbeks, after which the Afshars became native to those regions. Nader belonged to the Qereqlu branch of the Afshars.
 			</Text>
 		</Row>
@@ -171,7 +172,7 @@
 			<Text>The last great Asian military conqueror</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID">
-			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain Jewelry instead.</Text>
+			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain [ICON_RES_JEWELRY] Jewelry instead.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID_SHORT">
 			<Text>Sack of Delhi</Text>
@@ -291,7 +292,7 @@
 			<Text>Karkhane</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_HELP">
-			<Text>Workshop replacement. Provides 1 copy of [ICON_RES_DJSH_CARPETS] Carpets, +10% [ICON_PRODUCTION] Production, and an additional Engineer specialist slot.</Text>
+			<Text>Workshop replacement. Provides 1 copy of [ICON_RES_DJSH_CARPETS] Carpets, +10% [ICON_PRODUCTION] Production, and an additional Engineer specialist slot. Engineer specialists in this City provide +1 [ICON_CULTURE] Culture.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_KARKHANE_PEDIA">
 			<Text>The Karkhane is an Afsharid royal manufactory. It strengthens city production and supplies a copy of the Carpets luxury resource.</Text>
@@ -303,7 +304,7 @@
 			<Text>Grand Temple of Nader</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_HELP">
-			<Text>When this civilization conquers a city after building this National Wonder, gain Gold and Culture equal to 100 + 25 per population and 50 + 15 per population, respectively.</Text>
+			<Text>When this civilization conquers a City after building this National Wonder, gain 100 [ICON_GOLD] Gold plus 25 per [ICON_CITIZEN] Population and 50 [ICON_CULTURE] Culture plus 15 per [ICON_CITIZEN] Population.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILDING_DJSH_AFSHARID_GRAND_TEMPLE_PEDIA">
 			<Text>The Grand Temple commemorates Nader Shah's victories. Its conquest spoils strengthen the treasury and the cultural life of the Afsharid realm.</Text>
@@ -312,7 +313,7 @@
 			<Text>Carpets</Text>
 		</Row>
 		<Row Tag="TXT_KEY_RESOURCE_DJSH_CARPETS_HELP">
-			<Text>A luxury resource produced by the Karkhane.</Text>
+			<Text>A tradeable luxury resource produced by the Karkhane. A monopoly grants +6 [ICON_HAPPINESS_1] Happiness.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_RESOURCE_DJSH_CARPETS_TEXT">
 			<Text>Carpets are finely crafted floor coverings valued for their artistry and skilled manufacture. In Persia, carpet-making supported specialized workshops and a long-standing trade in luxury goods.</Text>
@@ -331,16 +332,16 @@
             <Text>Jazayerchi</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_HELP_DJSH_JAZAYERCHI">
-            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a friendly or allied mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. At the start of its turn, gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength per adjacent friendly or allied mounted unit, up to 2. Such mounted units gain the same bonus once when starting their turn adjacent to a friendly or allied Jazayerchi.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_DJSH_JAZAYERCHI_STRATEGY">
-            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a friendly or allied mounted unit.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. Starting a turn alongside mounted units boosts its movement and combat strength, stacking up to twice. Adjacent friendly or allied mounted units receive the bonus once at the start of their turn.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_HELP_EE">
-            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. When starting a turn next to a friendly or allied mounted unit, it gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength. Only the Afsharids may build it.</Text>
+            <Text>Replaces the Tercio. Has +2 [ICON_STRENGTH] Combat Strength. At the start of its turn, gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength per adjacent friendly or allied mounted unit, up to 2. Such mounted units gain the same bonus once when starting their turn adjacent to a friendly or allied Jazayerchi.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_JAZAYERCHI_STRATEGY_EE">
-            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. It is stronger than the unit it replaces and gains additional movement and combat strength when it starts its turn next to a friendly or allied mounted unit.</Text>
+            <Text>The Jazayerchi is an infantry unit unique to the Afsharids that replaces the Tercio. Starting a turn alongside mounted units boosts its movement and combat strength, stacking up to twice. Adjacent friendly or allied mounted units receive the bonus once at the start of their turn.</Text>
         </Row>
         <Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_RENAISSANCE_DJSH_JAZAYERCHI_TEXT">
             <Text>The Jazayerchi were a group of elite infantry musketeers of Nader Shah’s army. They wielded the Jazayer, a flintlock musket. It was of a much heavier calibre than their European counterparts and consequently had a greater range as well as improved accuracy. It was loaded using a horn rather than a paper cartridge, meaning it took longer to reload than its European equivalents. Units engaged in training several hours every day, with a clear emphasis given to drilling of the soldiers. Nader shaped the corps personally, taking individual command of them in battle. Although the Jazayerchi were an infantry corps they usually campaigned on mounts and occasionally fought as mounted troops also. They were used to achieve the hardest and most crucial tactical tasks due to their high quality as elite fighting troops, proving their worth in many battles including Mihmandust, Murche-Khort, Kirkuk, Yeghevard, Karnal and Kars.</Text>
@@ -353,33 +354,36 @@
             <Text>Savaran e Saltanati</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP">
-            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains a +20% flanking bonus, and suffers a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Costs 10% less [ICON_PRODUCTION] Production but has +1 [ICON_GOLD] Gold maintenance. Has +2 [ICON_STRENGTH] Combat Strength, Raider, and a smaller penalty when attacking Cities. Can move after attacking.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY">
-            <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
+            <Text>The Savaran e Saltanati replaces the Lancer. It is cheaper to build but costs more maintenance, has Raider, can move after attacking, and suffers a smaller penalty against Cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_HELP_EE">
-            <Text>Lancer replacement unique to the Afsharids. Has +2 [ICON_STRENGTH] Combat Strength, can move after attacking, gains a +20% flanking bonus, and suffers a smaller penalty when attacking cities.</Text>
+            <Text>Lancer replacement unique to the Afsharids. Costs 10% less [ICON_PRODUCTION] Production but has +1 [ICON_GOLD] Gold maintenance. Has +2 [ICON_STRENGTH] Combat Strength, Raider, and a smaller penalty when attacking Cities. Can move after attacking.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_STRATEGY_EE">
-            <Text>The Savaran e Saltanati is a mounted unit unique to the Afsharids that replaces the Lancer. It can move after attacking, is more effective when flanking, and suffers a smaller penalty against cities than the unit it replaces.</Text>
+            <Text>The Savaran e Saltanati replaces the Lancer. It is cheaper to build but costs more maintenance, has Raider, can move after attacking, and suffers a smaller penalty against Cities.</Text>
         </Row>
         <Row Tag="TXT_KEY_UNIT_MC_AFSHARID_SAVARAN_PEDIA">
             <Text>Savaran e Saltanati, translated as Royal Cavalry, were the most prestigious cavalry units belonging to the State and the Shah’s personal guard. The Afsharid, Jalayerid, Qajarid clans were used as the main pools of recruitment as well as the Shahsevan of Azerbaijan, and Iranian tribes of Western Iran. Elements within the Savaran-e Sepah-e Khorasan, which served as the shock cavalry of the Afsharid’s, were occasionally promoted by Nader Shah to the Savaran e Saltanati.</Text>
         </Row>
 
 		<!-- PROMOTIONS -->
+        <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_MIXED_ARMS">
+            <Text>Mixed Arms</Text>
+        </Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_MIXED_ARMS_HELP">
+            <Text>At the start of its turn, gains +1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength per adjacent friendly or allied mounted unit, up to 2. Friendly or allied mounted units gain the bonus once when starting their turn adjacent to this unit.</Text>
+        </Row>
         <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS">
-            <Text>Mixed arms</Text>
+            <Text>Mixed Arms Bonus</Text>
+        </Row>
+        <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS_2">
+            <Text>Mixed Arms Bonus II</Text>
         </Row>
         <Row Tag="TXT_KEY_PROMOTION_MC_JAZAYERCHI_BONUS_HELP">
             <Text>+1 [ICON_MOVES] Movement and +20% [ICON_STRENGTH] Combat Strength while active.</Text>
-        </Row>
-        <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING">
-            <Text>Flanking (20)</Text>
-        </Row>
-        <Row Tag="TXT_KEY_PROMOTION_MC_AFSHARID_FLANKING_HELP">
-            <Text>+20% flanking bonus.</Text>
         </Row>
 	</Language_en_US>
 </GameData>

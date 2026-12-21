@@ -29,6 +29,7 @@ local isDJSHAfsharidCivActive = JFD_IsCivilisationActive(civilisationAfsharidID)
 local unitJazayerchihaID = GameInfoTypes.UNIT_DJSH_JAZAYERCHI
 local unitcombatMountedID = GameInfoTypes.UNITCOMBAT_MOUNTED
 local promotionJazayerchihaBonusID = GameInfoTypes.PROMOTION_MC_JAZAYERCHI_BONUS
+local promotionJazayerchihaSecondBonusID = GameInfoTypes.PROMOTION_MC_JAZAYERCHI_BONUS_2
 local buildingGrandTempleID = GameInfoTypes.BUILDING_DJSH_AFSHARID_GRAND_TEMPLE
 --------------------------------------------------------------
 -- Afsharid Production from Kills (mostly from JFD's Iceland)
@@ -54,44 +55,49 @@ if isDJSHAfsharidCivActive then
 	GameEvents.UnitKilledInCombat.Add(DJSH_AfsharidProductionKills)
 end
 --------------------------------------------------------------
--- Jazayerchi Flanking Bonus
+-- Jazayerchi combined-arms bonus
 --------------------------------------------------------------
---------------------------------------------------------------
--- DJ_Afsharids_OnPlayerDoTurn
---------------------------------------------------------------
+local function DJSH_IsMounted(unit)
+	local info = GameInfo.Units[unit:GetUnitType()]
+	return unit:GetUnitCombatType() == unitcombatMountedID or
+		(info and (info.IsMounted == true or info.IsMounted == 1))
+end
+
+local function DJSH_AreFriendly(jazayerchiOwner, mountedOwner)
+	if not jazayerchiOwner or not mountedOwner or not jazayerchiOwner:IsAlive() or not mountedOwner:IsAlive() then return false end
+	if jazayerchiOwner:IsBarbarian() or mountedOwner:IsBarbarian() then return false end
+	local jazayerchiTeamID = jazayerchiOwner:GetTeam()
+	local mountedTeamID = mountedOwner:GetTeam()
+	local jazayerchiTeam = Teams[jazayerchiTeamID]
+	if jazayerchiTeam:IsAtWar(mountedTeamID) then return false end
+	if jazayerchiTeamID == mountedTeamID then return true end
+	if mountedOwner:IsMinorCiv() then return mountedOwner:IsFriends(jazayerchiOwner:GetID()) end
+	if jazayerchiOwner:IsMinorCiv() then return jazayerchiOwner:IsFriends(mountedOwner:GetID()) end
+	return jazayerchiOwner:IsDoF(mountedOwner:GetID()) or
+		jazayerchiTeam:IsDefensivePact(mountedTeamID) or jazayerchiTeam:IsVassal(mountedTeamID) or
+		Teams[mountedTeamID]:IsVassal(jazayerchiTeamID)
+end
+
 function DJ_Afsharids_OnPlayerDoTurn(playerID)
 	local player = Players[playerID]
-	if not player or not player:IsAlive() then return end
-	if player:IsBarbarian() or player:IsMinorCiv() then return end
-	local playerTeamID = player:GetTeam()
-	local playerTeam = Teams[playerTeamID]
+	if not player or not player:IsAlive() or player:IsBarbarian() then return end
 	for unit in player:Units() do
-		if unit:GetUnitType() == unitJazayerchihaID then
-			local hasPromotion = false
-			local unitPlot = unit:GetPlot()
-			for loopUnit in C15_NearbyUnitIterator(unitPlot, false) do
-				-- Include mounted skirmishers as well as units in the mounted combat class.
-				local unitInfo = GameInfo.Units[loopUnit:GetUnitType()]
-				if loopUnit:GetUnitCombatType() == unitcombatMountedID or
-					(unitInfo and (unitInfo.IsMounted == true or unitInfo.IsMounted == 1)) then
-					local otherID = loopUnit:GetOwner()
-					local other = Players[otherID]
-					if other and other:IsAlive() then
-						local otherTeamID = other:GetTeam()
-						-- Friendly city-states and allied major civilizations also qualify.
-						if not playerTeam:IsAtWar(otherTeamID) and
-							(otherTeamID == playerTeamID or
-							 (other:IsMinorCiv() and other:IsFriends(playerID)) or
-							 (not other:IsMinorCiv() and not other:IsBarbarian() and
-							  (player:IsDoF(otherID) or playerTeam:IsDefensivePact(otherTeamID) or
-							   playerTeam:IsVassal(otherTeamID) or Teams[otherTeamID]:IsVassal(playerTeamID)))) then
-							hasPromotion = true
-							break
-						end
-					end
+		local isJazayerchi = unit:GetUnitType() == unitJazayerchihaID
+		if isJazayerchi or DJSH_IsMounted(unit) then
+			local adjacentCount = 0
+			for otherUnit in C15_NearbyUnitIterator(unit:GetPlot(), false) do
+				local other = Players[otherUnit:GetOwner()]
+				if isJazayerchi and DJSH_IsMounted(otherUnit) and DJSH_AreFriendly(player, other) then
+					adjacentCount = adjacentCount + 1
+				elseif not isJazayerchi and otherUnit:GetUnitType() == unitJazayerchihaID and DJSH_AreFriendly(other, player) then
+					adjacentCount = 1
+				end
+				if adjacentCount >= (isJazayerchi and 2 or 1) then
+					break
 				end
 			end
-			unit:SetHasPromotion(promotionJazayerchihaBonusID, hasPromotion)
+			unit:SetHasPromotion(promotionJazayerchihaBonusID, adjacentCount >= 1)
+			unit:SetHasPromotion(promotionJazayerchihaSecondBonusID, isJazayerchi and adjacentCount >= 2)
 		end
 	end
 end

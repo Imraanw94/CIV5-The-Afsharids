@@ -94,6 +94,9 @@ INSERT INTO Building_YieldFromInternalTR (BuildingType, YieldType, Yield)
 SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', YieldType, Yield
 FROM Building_YieldFromInternalTR WHERE BuildingType = 'BUILDING_WORKSHOP';
 
+INSERT INTO Building_SpecialistYieldChangesLocal (BuildingType, SpecialistType, YieldType, Yield)
+VALUES ('BUILDING_DJSH_AFSHARID_KARKHANE', 'SPECIALIST_ENGINEER', 'YIELD_CULTURE', 1);
+
 INSERT INTO Building_ClassesNeededInCity (BuildingType, BuildingClassType)
 SELECT 'BUILDING_DJSH_AFSHARID_KARKHANE', BuildingClassType
 FROM Building_ClassesNeededInCity WHERE BuildingType = 'BUILDING_WORKSHOP';
