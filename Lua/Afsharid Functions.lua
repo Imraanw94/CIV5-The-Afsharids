@@ -121,77 +121,70 @@ function DJSH_AfsharidRandomLuxury(oldOwnerID, isCapital, iX, iY, newOwnerID, iP
 		return
 	end
 
-	-- Reuse JFD's Saffron when available; otherwise use this mod's standalone resource.
-	local resourceID = GameInfoTypes.RESOURCE_JFD_SAFFRON or GameInfoTypes.RESOURCE_DJSH_SAFFRON
-	if not resourceID then
-		print("Afsharid conquest reward: Saffron resource is missing")
-		return
+	local preciousIDs, available, preferred = {}, {}, {}
+	for _, resourceType in ipairs(preciousLuxuryTypes) do
+		local id = GameInfoTypes[resourceType]
+		if id then preciousIDs[id] = true end
 	end
 
-	-- Saffron is the default; the other half of the roll tries to select a precious luxury.
-	if Game.Rand(2, "Afsharid conquest luxury") == 1 then
-		local preciousIDs, available, preferred = {}, {}, {}
-		for _, resourceType in ipairs(preciousLuxuryTypes) do
-			local id = GameInfoTypes[resourceType]
-			if id then preciousIDs[id] = true end
-		end
-
-		-- Capture has already changed ownership, so transferred working plots only approximate
-		-- the defeated player's former resources and can include previously owned plots.
-		for i = 0, Map.GetNumPlots() - 1 do
-			local resourcePlot = Map.GetPlotByIndex(i)
-			local id = resourcePlot:GetResourceType()
-			if preciousIDs[id] then
-				available[id] = true
-				local owner = resourcePlot:GetOwner()
-				if owner == oldOwnerID then
-					preferred[id] = true
-				elseif owner == newOwnerID then
-					local workingCity = resourcePlot:GetWorkingCity()
-					if workingCity and workingCity:GetOwner() == newOwnerID and workingCity:GetID() == city:GetID() then
-						preferred[id] = true
-					end
-				end
-			end
-		end
-
-		-- Include resources supplied to living civilizations and city-states, not just map tiles.
-		for i = 0, GameDefines.MAX_CIV_PLAYERS - 1 do
-			local other = Players[i]
-			if other and other:IsAlive() then
-				for id in pairs(preciousIDs) do
-					if other:GetNumResourceTotal(id, true) > 0 then
-						available[id] = true
-						if i == oldOwnerID then preferred[id] = true end
-					end
-				end
-			end
-		end
-
-		-- Also consider resource-producing buildings that survived in the captured city.
-		for row in GameInfo.Building_ResourceQuantity() do
-			local id = GameInfoTypes[row.ResourceType]
-			local buildingID = GameInfoTypes[row.BuildingType]
-			if preciousIDs[id] and buildingID and row.Quantity > 0 and city:GetNumBuilding(buildingID) > 0 then
-				available[id] = true
+	-- Capture has already changed ownership, so transferred working plots only approximate
+	-- the defeated player's former resources and can include previously owned plots.
+	for i = 0, Map.GetNumPlots() - 1 do
+		local resourcePlot = Map.GetPlotByIndex(i)
+		local id = resourcePlot:GetResourceType()
+		if preciousIDs[id] then
+			available[id] = true
+			local owner = resourcePlot:GetOwner()
+			if owner == oldOwnerID then
 				preferred[id] = true
+			elseif owner == newOwnerID then
+				local workingCity = resourcePlot:GetWorkingCity()
+				if workingCity and workingCity:GetOwner() == newOwnerID and workingCity:GetID() == city:GetID() then
+					preferred[id] = true
+				end
 			end
 		end
+	end
 
-		-- Prefer the defeated player's candidates; otherwise use all available precious luxuries.
-		-- If neither pool has entries, the default Saffron reward remains unchanged.
-		local pool, fallback = {}, {}
-		for _, resourceType in ipairs(preciousLuxuryTypes) do
-			local id = GameInfoTypes[resourceType]
-			if id and available[id] then
-				fallback[#fallback + 1] = id
-				if preferred[id] then pool[#pool + 1] = id end
+	-- Include resources supplied to living civilizations and city-states, not just map tiles.
+	for i = 0, GameDefines.MAX_CIV_PLAYERS - 1 do
+		local other = Players[i]
+		if other and other:IsAlive() then
+			for id in pairs(preciousIDs) do
+				if other:GetNumResourceTotal(id, true) > 0 then
+					available[id] = true
+					if i == oldOwnerID then preferred[id] = true end
+				end
 			end
 		end
-		if #pool == 0 then pool = fallback end
-		if #pool > 0 then
-			resourceID = pool[Game.Rand(#pool, "Afsharid precious luxury") + 1]
+	end
+
+	-- Also consider resource-producing buildings that survived in the captured city.
+	for row in GameInfo.Building_ResourceQuantity() do
+		local id = GameInfoTypes[row.ResourceType]
+		local buildingID = GameInfoTypes[row.BuildingType]
+		if preciousIDs[id] and buildingID and row.Quantity > 0 and city:GetNumBuilding(buildingID) > 0 then
+			available[id] = true
+			preferred[id] = true
 		end
+	end
+
+	-- Prefer the defeated player's candidates; otherwise use all available precious luxuries.
+	local pool, fallback = {}, {}
+	for _, resourceType in ipairs(preciousLuxuryTypes) do
+		local id = GameInfoTypes[resourceType]
+		if id and available[id] then
+			fallback[#fallback + 1] = id
+			if preferred[id] then pool[#pool + 1] = id end
+		end
+	end
+	if #pool == 0 then pool = fallback end
+	-- Jewelry is the fallback even when it has no existing source in the world.
+	local resourceID = #pool > 0 and pool[Game.Rand(#pool, "Afsharid precious luxury") + 1]
+		or GameInfoTypes.RESOURCE_JEWELRY
+	if not resourceID then
+		print("Afsharid conquest reward: Jewelry resource is missing")
+		return
 	end
 
 	local resource = GameInfo.Resources[resourceID]

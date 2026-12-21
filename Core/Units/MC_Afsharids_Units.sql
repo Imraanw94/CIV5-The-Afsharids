@@ -56,6 +56,10 @@ INSERT INTO Unit_ClassUpgrades (UnitType, UnitClassType)
 SELECT 'UNIT_MC_AFSHARID_SAVARAN', UnitClassType
 FROM Unit_ClassUpgrades WHERE UnitType = 'UNIT_LANCER';
 
+INSERT INTO Unit_ResourceQuantityRequirements (UnitType, ResourceType, Cost)
+SELECT 'UNIT_MC_AFSHARID_SAVARAN', ResourceType, Cost
+FROM Unit_ResourceQuantityRequirements WHERE UnitType = 'UNIT_LANCER';
+
 INSERT INTO Unit_Flavors (UnitType, FlavorType, Flavor)
 SELECT 'UNIT_DJSH_JAZAYERCHI', FlavorType, Flavor
 FROM Unit_Flavors WHERE UnitType = 'UNIT_SPANISH_TERCIO';

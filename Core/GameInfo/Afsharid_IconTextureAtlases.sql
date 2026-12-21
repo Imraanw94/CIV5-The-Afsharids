@@ -27,22 +27,12 @@ VALUES ('MC_AFSHARIDS_ATLAS', 256, 'MC_AFSHARIDS_256.dds', 2, 2),
        ('DJSH_AFSHARID_SAFAVID_ATLAS', 48, 'DJSHAfsharid_SafavidAtlas48.dds', 3, 2),
        ('DJSH_AFSHARID_SAFAVID_ATLAS', 45, 'DJSHAfsharid_SafavidAtlas45.dds', 3, 2),
        ('DJSH_AFSHARID_SAFAVID_ATLAS', 32, 'DJSHAfsharid_SafavidAtlas32.dds', 3, 2),
-       ('DJSH_AFSHARID_SAFAVID_ATLAS', 24, 'DJSHAfsharid_SafavidAtlas24.dds', 3, 2),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 256, 'DJSHAfsharid_Saffron_256.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 128, 'DJSHAfsharid_Saffron_128.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 80, 'DJSHAfsharid_Saffron_80.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 64, 'DJSHAfsharid_Saffron_64.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 48, 'DJSHAfsharid_Saffron_48.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 45, 'DJSHAfsharid_Saffron_45.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 32, 'DJSHAfsharid_Saffron_32.dds', 1, 1),
-       ('DJSH_AFSHARID_SAFFRON_ATLAS', 24, 'DJSHAfsharid_Saffron_24.dds', 1, 1);
+       ('DJSH_AFSHARID_SAFAVID_ATLAS', 24, 'DJSHAfsharid_SafavidAtlas24.dds', 3, 2);
 
 INSERT INTO IconFontTextures (IconFontTexture, IconFontTextureFile)
-VALUES ('ICON_FONT_TEXTURE_DJSH_CARPETS', 'DJSHAfsharid_CarpetsFont'),
-       ('ICON_FONT_TEXTURE_DJSH_SAFFRON', 'DJSHAfsharid_SaffronFont');
+VALUES ('ICON_FONT_TEXTURE_DJSH_CARPETS', 'DJSHAfsharid_CarpetsFont');
 
 INSERT INTO IconFontMapping (IconName, IconFontTexture, IconMapping)
-VALUES ('ICON_RES_DJSH_CARPETS', 'ICON_FONT_TEXTURE_DJSH_CARPETS', 1),
-       ('ICON_RES_DJSH_SAFFRON', 'ICON_FONT_TEXTURE_DJSH_SAFFRON', 1);
+VALUES ('ICON_RES_DJSH_CARPETS', 'ICON_FONT_TEXTURE_DJSH_CARPETS', 1);
 --==========================================================================================================================	
 --==========================================================================================================================	

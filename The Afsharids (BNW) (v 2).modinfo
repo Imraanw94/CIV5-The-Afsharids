@@ -5,15 +5,14 @@
     <Teaser>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).</Teaser>
     <Description>This mod adds the Afsharids to the game as a playable civilization. Requires Vox Populi 5.5.1 and Brave New World (DLC).[NEWLINE][NEWLINE]
 Leader: Nader Shah[NEWLINE][NEWLINE]
-UA: Sack of Delhi - Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of Saffron or an available precious luxury, with equal chances. Luxuries held by the defeated civilization are preferred; if none are available in the world, gain Saffron.[NEWLINE][NEWLINE]
+UA: Sack of Delhi - Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain Jewelry instead.[NEWLINE][NEWLINE]
 UU: Jazayerchi. Replaces the Tercio. Gains +2 [ICON_STRENGTH] Combat Strength and, while adjacent to a friendly or allied mounted unit at the start of its turn, gains +1 [ICON_MOVES] Movement and +20% Combat Strength.[NEWLINE][NEWLINE]
 UU: Savaran e Saltanati. Replaces the Lancer. Gains +2 [ICON_STRENGTH] Combat Strength, is more expensive, can move after attacking, and suffers a smaller penalty when attacking cities. It also gains a +20% flanking bonus.[NEWLINE][NEWLINE]
 UB: Karkhane. Replaces the Workshop and provides 1 copy of the Carpets luxury resource.[NEWLINE][NEWLINE]
 UNW: Grand Temple of Nader. Grants Gold and Culture whenever the Afsharids conquer a city after building it.[NEWLINE][NEWLINE]
 Credits:[NEWLINE]
 regalmanemperor: map image[NEWLINE]
-Light in the East - The Safavid Empire, by regalman: shared icon atlas; Sukritact: Karkhane icon assistance; Barathor: Carpets icon; Janboruta and Tomatekh: other Safavid atlas icons[NEWLINE]
-JFD's Exploration Continued Expanded, by JFD, Sukritact and Janboruta: Saffron artwork</Description>
+Light in the East - The Safavid Empire, by regalman: shared icon atlas; Sukritact: Karkhane icon assistance; Barathor: Carpets icon; Janboruta and Tomatekh: other Safavid atlas icons</Description>
     <Authors>DJSHenninger</Authors>
     <SpecialThanks>Civitar, regalmanemperor</SpecialThanks>
     <HideSetupGame>0</HideSetupGame>
@@ -43,7 +42,6 @@ JFD's Exploration Continued Expanded, by JFD, Sukritact and Janboruta: Saffron a
     <Mod id="31a31d1c-b9d7-45e1-842c-23232d66cd47" minversion="0" maxversion="999" title="JFD's Cultural Diversity (Core)" />
     <Mod id="fe245559-0525-41bb-9e1c-b281e018b5fc" minversion="0" maxversion="999" title="Civilization Appropriate Great General and Great Admiral Names" />
     <Mod id="1f941088-b185-4159-865c-472df81247b2" minversion="0" maxversion="999" title="Sukritact's Events and Decisions" />
-    <Mod id="6676902b-b907-45f1-8db5-32dcb2135eee" minversion="0" maxversion="999" title="JFD's Exploration Continued Expanded" />
     <Mod id="d99bf7aa-51ac-4bef-bd88-d765b28e260e" minversion="0" maxversion="999" title="JFD's Sovereignty" />
     <Mod id="a19351c5-c0b3-4b07-8695-4affaa199949" minversion="0" maxversion="999" title="JFD's and Pouakai's Mercenaries" />
     <Mod id="34c6919a-fcb5-44cf-8a76-78380dbc39ab" minversion="0" maxversion="999" title="JFD's Chartered Ventures" />
@@ -52,16 +50,6 @@ JFD's Exploration Continued Expanded, by JFD, Sukritact and Janboruta: Saffron a
   <Files>
     <File md5="6E04C87FF8F27FA98940A1A10DA3895E" import="1">Art/Atlases/DJSHAfsharid_CarpetsFont.dds</File>
     <File md5="13139C7CCF6E4475ADA1392F3D1AB847" import="1">Art/Atlases/DJSHAfsharid_CarpetsFont.ggxml</File>
-    <File md5="E2C64B9A498DBF474524C300750E3354" import="1">Art/Atlases/DJSHAfsharid_SaffronFont.dds</File>
-    <File md5="F1A13417B44A4E96B6931701E0531175" import="1">Art/Atlases/DJSHAfsharid_SaffronFont.ggxml</File>
-    <File md5="F3D92461D3B59BB7BF4D86C4E2854D42" import="1">Art/Atlases/DJSHAfsharid_Saffron_24.dds</File>
-    <File md5="28C6C369D73BD864C2CF50E5645AAD72" import="1">Art/Atlases/DJSHAfsharid_Saffron_32.dds</File>
-    <File md5="1D62E5CF8FA28BC3D608C101EE04B138" import="1">Art/Atlases/DJSHAfsharid_Saffron_45.dds</File>
-    <File md5="B8974FEEA47236E9F02F16D314A48662" import="1">Art/Atlases/DJSHAfsharid_Saffron_48.dds</File>
-    <File md5="0D26F422AC456FAA4C96B36812A9A410" import="1">Art/Atlases/DJSHAfsharid_Saffron_64.dds</File>
-    <File md5="76CE27597DF6EDE73905D8CDCCBFA678" import="1">Art/Atlases/DJSHAfsharid_Saffron_80.dds</File>
-    <File md5="CA03719A4DE7594592A43D4D8A26FAC0" import="1">Art/Atlases/DJSHAfsharid_Saffron_128.dds</File>
-    <File md5="99258AFE91F9D9E6F8A67C6961F99CF6" import="1">Art/Atlases/DJSHAfsharid_Saffron_256.dds</File>
     <File md5="E8E4D4CB99209DEEDB01F5291184D5E6" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas24.dds</File>
     <File md5="61AC5D1DECB0FC0FD30BFF5268CEBC32" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas32.dds</File>
     <File md5="644348CAF2ADBEAE232D6A01D30E40B6" import="1">Art/Atlases/DJSHAfsharid_SafavidAtlas45.dds</File>
@@ -103,16 +91,16 @@ JFD's Exploration Continued Expanded, by JFD, Sukritact and Janboruta: Saffron a
     <File md5="B053B4A8D78AC8A21EEADC89D832AC24" import="1">Core/Art/Afsharid_Scene.xml</File>
     <File md5="08016177C7442AF766FC6F7E48F7686B" import="0">Core/Art/MC_JazayerchiArtDef.sql</File>
     <File md5="2ABA266DF894B7114D7FE480B375FD07" import="0">Core/Art/MC_SavaranArtDef.sql</File>
-    <File md5="86599348948325F336390D3395A08415" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
-    <File md5="A8771C6F4678D654A44D9F1B230E6552" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
-    <File md5="0794AB51FEAAEFF40275564057D10B72" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
+    <File md5="B6C00AE02CA472AD6A2802E98B7D11E1" import="0">Core/Buildings/Afsharid_Buildings.sql</File>
+    <File md5="51C333270AC1CD1C8299B27A37269A22" import="0">Core/Civilizations/Afsharid_Civilization.sql</File>
+    <File md5="39A4DFE3BD42429A476C688B65A8EBCC" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
     <File md5="F1A936D81BA224579522E513334C9AB2" import="0">Core/GameInfo/DJSHAfsharid_Music.xml</File>
     <File md5="BC49DAC983CEA13AF4BB518860E41C85" import="0">Core/Leaders/Afsharid_Leader.sql</File>
-    <File md5="FADC461B0DAF862915CA31CF401B55C4" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
-    <File md5="D3EC04ADEA5EE6C1E34D9E88E1B80EC5" import="0">Core/Resources/Afsharid_Resources.sql</File>
+    <File md5="414765458441B5488937A5E6EC2EA767" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
+    <File md5="CEC086ED35C7275DDD6A93FCDF666228" import="0">Core/Resources/Afsharid_Resources.sql</File>
     <File md5="287FBBC4B4060A377B155509BEFC1BFC" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
-    <File md5="ACE860A453CD3DE139C590C00F441F64" import="0">Core/Units/MC_Afsharids_Units.sql</File>
-    <File md5="DF5B9062B94C1FDCC2A2BF0D033E2065" import="0">Lua/Afsharid Functions.lua</File>
+    <File md5="4C7F205AC67EFB639F4DF81E4C0B1736" import="0">Core/Units/MC_Afsharids_Units.sql</File>
+    <File md5="82B6183B6CFD94B25B43086AF92D1578" import="0">Lua/Afsharid Functions.lua</File>
     <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
