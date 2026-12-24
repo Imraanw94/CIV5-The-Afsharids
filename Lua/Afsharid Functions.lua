@@ -39,7 +39,8 @@ function DJSH_AfsharidProductionKills(killerID, killedID, killedUnitType)
 	if (player:GetCivilizationType() == GameInfoTypes["CIVILIZATION_DJSH_AFSHARID"] and player:IsAlive()) then
 		local unitCombatClass = GameInfo.Units[killedUnitType].CombatClass
 		if (unitCombatClass == "UNITCOMBAT_GUN" or unitCombatClass == "UNITCOMBAT_MOUNTED" or unitCombatClass == "UNITCOMBAT_SIEGE" or unitCombatClass == "UNITCOMBAT_ARCHER" or unitCombatClass == "UNITCOMBAT_ARMOR" or unitCombatClass == "UNITCOMBAT_RECON" or unitCombatClass == "UNITCOMBAT_MELEE") then	
-			local reward = math.floor(GameInfo.Units[killedUnitType].Combat * 1)
+			local speed = GameInfo.GameSpeeds[Game.GetGameSpeedType()]
+			local reward = math.floor(GameInfo.Units[killedUnitType].Combat * speed.InstantYieldPercent / 100)
 			for city in player:Cities() do
 				city:ChangeProduction(reward)
 			end

@@ -172,7 +172,7 @@
 			<Text>The last great Asian military conqueror</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID">
-			<Text>Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain [ICON_RES_JEWELRY] Jewelry instead.</Text>
+			<Text>Killing land units grants [ICON_PRODUCTION] Production in all Cities based on the defeated unit's [ICON_STRENGTH] Combat Strength, scaling with game speed. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain [ICON_RES_JEWELRY] Jewelry instead.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_DJSH_AFSHARID_SHORT">
 			<Text>Sack of Delhi</Text>

@@ -5,7 +5,7 @@
     <Teaser>This mod adds the Afsharids to the game as a playable civilization. Requires Brave New World (DLC).</Teaser>
     <Description>This mod adds the Afsharids to the game as a playable civilization. Requires Vox Populi 5.5.1 and Brave New World (DLC).[NEWLINE][NEWLINE]
 Leader: Nader Shah[NEWLINE][NEWLINE]
-UA: Sack of Delhi - Gain a [ICON_PRODUCTION] Production Boost in all Cities from killing land units. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain [ICON_RES_JEWELRY] Jewelry instead.[NEWLINE][NEWLINE]
+UA: Sack of Delhi - Killing land units grants [ICON_PRODUCTION] Production in all Cities based on the defeated unit's [ICON_STRENGTH] Combat Strength, scaling with game speed. Conquering a City grants a permanent copy of an available precious luxury, preferring those held by the defeated civilization. If none are available in the world, gain [ICON_RES_JEWELRY] Jewelry instead.[NEWLINE][NEWLINE]
 UU: Jazayerchi. Replaces the Tercio. Gains +2 [ICON_STRENGTH] Combat Strength and, at the start of its turn, +1 [ICON_MOVES] Movement and +20% Combat Strength per adjacent friendly or allied mounted unit, up to twice. Friendly or allied mounted units gain the bonus once when starting their turn next to a Jazayerchi.[NEWLINE][NEWLINE]
 UU: Savaran e Saltanati. Replaces the Lancer. Costs 10% less Production and +1 Gold maintenance. Gains +2 [ICON_STRENGTH] Combat Strength and Raider, can move after attacking, and suffers a smaller penalty when attacking cities.[NEWLINE][NEWLINE]
 UB: Karkhane. Replaces the Workshop, provides 1 copy of [ICON_RES_DJSH_CARPETS] Carpets, and grants local Engineers +1 [ICON_CULTURE] Culture.[NEWLINE][NEWLINE]
@@ -96,11 +96,11 @@ Light in the East - The Safavid Empire, by regalman: shared icon atlas; Sukritac
     <File md5="39A4DFE3BD42429A476C688B65A8EBCC" import="0">Core/GameInfo/Afsharid_IconTextureAtlases.sql</File>
     <File md5="F1A936D81BA224579522E513334C9AB2" import="0">Core/GameInfo/DJSHAfsharid_Music.xml</File>
     <File md5="BC49DAC983CEA13AF4BB518860E41C85" import="0">Core/Leaders/Afsharid_Leader.sql</File>
-    <File md5="5140A2B6BC47D8EEDFB153A26F4BA431" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
+    <File md5="129FB162BC86495677F7B7EB065AFB15" import="0">Core/Text/DJSHAfsharid_GameText.xml</File>
     <File md5="7A849B2398315ECF313F8399D49D5E83" import="0">Core/Resources/Afsharid_Resources.sql</File>
     <File md5="2624CCC234CEEC45C465D0B2E9573FEB" import="0">Core/Units/MC_Afsharids_UnitPromotions.sql</File>
     <File md5="836C4B4BC96E8B5493CF2E202AFF60BC" import="0">Core/Units/MC_Afsharids_Units.sql</File>
-    <File md5="4AB7B3BD6081FB6195FA039AC484E878" import="0">Lua/Afsharid Functions.lua</File>
+    <File md5="514A190867DC1E1DA460D15C662A65DA" import="0">Lua/Afsharid Functions.lua</File>
     <File md5="73F699A3FFF220A3704F9490089C45B1" import="1">Lua/C15_IteratorPack_v4.lua</File>
     <File md5="84A092CC71C06A17CA7D3AF046064378" import="1">Music/DJSHAfsharidWar.mp3</File>
     <File md5="A493CEF3FD19DFF00AD55B2C424435C3" import="1">Music/DJSHAfsharidPeace.mp3</File>
